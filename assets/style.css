@@ -252,3 +252,13 @@ blockquote.story{margin:.8rem 0;padding:.9rem 1.1rem;border:var(--vien) solid va
 /* Link và URL dài (danh sách nguồn) được ngắt dòng, không làm tràn khổ điện thoại */
 main a,main li,main td,main th{overflow-wrap:anywhere}
 .table-wrap,.tbl{max-width:100%}
+
+/* Hình lớn bấm được ở trang chủ (09/12/2026) */
+.hinh-lon{margin:1.2rem 0 1.8rem;border:var(--vien) solid var(--c-line);border-radius:var(--bo-lon);box-shadow:0 var(--bong) 0 var(--c-line);background:var(--m2);padding:1rem 1rem .6rem}
+.hinh-lon svg{display:block;width:100%;height:auto;max-height:440px}
+.hinh-lon a .k{transition:transform .2s;transform-box:fill-box;transform-origin:50% 100%}
+.hinh-lon a:hover .k,.hinh-lon a:focus-visible .k{transform:translateY(-8px)}
+.hinh-lon a:focus-visible{outline:none}
+.hinh-lon a:focus-visible .k>*:first-child{stroke:var(--coral-500)}
+.hinh-lon text{font-family:var(--f-title);font-weight:800;fill:#1f2a48;pointer-events:none}
+.hinh-lon figcaption{font-size:.9rem;color:var(--c-muted);margin:.4rem .2rem 0}
