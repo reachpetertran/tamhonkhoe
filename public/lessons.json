@@ -1,0 +1,1824 @@
+{
+ "phien_ban": "v1",
+ "site": "tamhonkhoe.com",
+ "giay_phep": "CC BY 4.0 (ngoại lệ theo nguồn)",
+ "so_bai": 227,
+ "bai": [
+  {
+   "id": "giao-thoa/tuan-01",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 0 – Tuần 1: Dừng lại",
+   "mo_ta": "Ba truyền thống cùng dạy một việc nhỏ: dừng một nhịp trước khi phản ứng. Mỗi ngày 10 phút.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-02",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 0 – Tuần 2: Biết ơn",
+   "mo_ta": "Ba truyền thống cùng dạy nhìn ra điều mình đã nhận được. Mỗi ngày 10 phút: đọc chậm, ghi ba dòng, cảm ơn một người.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-03",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 0 – Tuần 3: Quy tắc Vàng",
+   "mo_ta": "Ba truyền thống cùng dạy đặt mình vào chỗ người khác, mỗi nơi nói theo một cách. Mỗi ngày 10–15 phút: đọc chậm, đổi vai, làm một việc.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-04",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 0 – Tuần 4: Kỷ luật",
+   "mo_ta": "Ba truyền thống cùng coi trọng việc thắng chính mình và việc nhỏ làm đều đặn. Mỗi ngày 10 phút: đọc chậm, giữ một việc nhỏ cố định.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-05",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 0 – Tuần 5: Nghỉ ngơi",
+   "mo_ta": "Ba truyền thống cùng dành chỗ cho việc ngưng làm, mỗi nơi vì một lý do khác. Mỗi tuần một khoảng ngưng việc, mỗi ngày 15 phút không thiết bị.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-06",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 0 – Tuần 6: Phục vụ",
+   "mo_ta": "Ba truyền thống cùng dạy làm việc cho người khác mà không chờ đáp lại, mỗi nơi vì một lý do khác. Hai việc giúp người trong tuần, mỗi ngày 10 phút.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-07",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 1 – Tuần 7: Lòng từ",
+   "mo_ta": "Ba truyền thống cùng dạy mong điều tốt cho người khác, kể cả người mình không quen. Thực hành gửi lời chúc lành 10 phút mỗi ngày.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-07/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-08",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 1 – Tuần 8: Tha thứ",
+   "mo_ta": "Ba truyền thống cùng dạy buông oán, mỗi nơi vì một lý do khác. Một lá thư tha thứ không gửi cho một tổn thương nhẹ đã qua. Không dùng cho tổn thương do bạo lực hay xâm hại.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-08/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-09",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 1 – Tuần 9: Buông cái tôi",
+   "mo_ta": "Ba truyền thống cùng dạy bớt đặt mình lên trước: như nước chảy chỗ thấp, làm mà không đòi quả, không cho mình hơn ai. Mỗi ngày một lần nhường lời hoặc nhận sai.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-09/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-10",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 1 – Tuần 10: Chấp nhận vô thường",
+   "mo_ta": "Ba truyền thống cùng dạy nhìn thẳng vào điều mình không đổi được, mỗi nơi trên một nền niềm tin khác. Mỗi ngày phân loại ba nỗi lo: đổi được hay không.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-10/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-11",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 1 – Tuần 11: Im lặng",
+   "mo_ta": "Ba truyền thống cùng tìm đến sự im lặng bên trong, nhưng hướng tới những điều rất khác nhau. Ngồi im mỗi ngày, tăng dần tới 15 phút.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-11/",
+   "cho_tre": false
+  },
+  {
+   "id": "giao-thoa/tuan-12",
+   "khoa": "giao-thoa",
+   "tieu_de": "Giao thoa 1 – Tuần 12: Cho đi và ôn tập",
+   "mo_ta": "Ba truyền thống cùng dạy cho đi, mỗi nơi vì một lý do khác. Cho đi một lần trong tuần, rồi nhìn lại cả 12 thói quen của Giao thoa 0 và 1.",
+   "url": "https://tamhonkhoe.com/giao-thoa/tuan-12/",
+   "cho_tre": false
+  },
+  {
+   "id": "goc-tre/gtr-01",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 1: Tượng đá biết thở",
+   "mo_ta": "Trò chơi đi lại rồi đứng yên như tượng đá, đếm 3 hơi thở và kể một điều mình nhận ra. Đi cùng tuần Giao thoa \"Dừng lại\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-01/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-02",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 2: Ai đã giúp mình hôm nay?",
+   "mo_ta": "Kể ba điều: một người đã giúp mình, một điều trong thiên nhiên, một việc cơ thể làm được; rồi vẽ thiệp cảm ơn. Đi cùng tuần Giao thoa \"Biết ơn\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-02/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-03",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 3: Đổi giày",
+   "mo_ta": "Vẽ một chiếc giày, đổi giấy cho nhau, rồi tưởng tượng mình \"đi giày\" của người khác trong một tình huống nhỏ. Đi cùng tuần Giao thoa \"Quy tắc Vàng\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-03/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-04",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 4: Một viên sỏi mỗi ngày",
+   "mo_ta": "Chọn một việc nhỏ làm mỗi ngày; làm xong thì thả một viên sỏi vào lọ, cuối tuần cùng đếm. Đi cùng tuần Giao thoa \"Kỷ luật\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-04/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-05",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 5: Lọ nước đục",
+   "mo_ta": "Lắc một lọ nước có chút đất cho đục, rồi cùng ngồi yên nhìn nước trong dần. Đi cùng tuần Giao thoa \"Nghỉ ngơi\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-05/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-06",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 6: Việc tốt cho người trong nhà",
+   "mo_ta": "Chọn một người trong nhà có thể cần giúp và làm \"bí mật\" một việc nhỏ cho người đó. Đi cùng tuần Giao thoa \"Phục vụ\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-06/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-07",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 7: Gửi lời chúc",
+   "mo_ta": "Chọn ba người hoặc vật để chúc, rồi nói hoặc vẽ một điều mong cho họ. Đi cùng tuần Giao thoa \"Lòng từ\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-07/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-08",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 8: Làm lành",
+   "mo_ta": "Sau một lần cãi nhau nhỏ, khi đã bình tĩnh, mỗi bé nói cảm giác của mình và cùng nghĩ một cách sửa. Đi cùng tuần Giao thoa \"Tha thứ\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-08/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-09",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 9: Nước chảy chỗ thấp",
+   "mo_ta": "Nhỏ nước lên một chiếc khay nghiêng, xem nước chảy về chỗ thấp, rồi chọn một việc \"như nước\". Đi cùng tuần Giao thoa \"Buông cái tôi\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-09/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-10",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 10: Lá rơi",
+   "mo_ta": "Nhặt lá xanh, vàng, nâu, xếp theo màu và kể những thứ quanh mình thay đổi. Chỉ nói về thay đổi trong tự nhiên. Đi cùng tuần Giao thoa \"Chấp nhận vô thường\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-10/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-11",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 11: Nghe chuông tắt dần",
+   "mo_ta": "Gõ nhẹ một cái chuông, lắng nghe tiếng ngân nhỏ dần, giơ tay khi không còn nghe thấy. Đi cùng tuần Giao thoa \"Im lặng\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-11/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-12",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 12: Món quà nhỏ",
+   "mo_ta": "Chọn một người để tặng một tấm thiệp tự vẽ hoặc một món đồ chơi trẻ tự muốn cho, rồi cùng mang đi tặng. Đi cùng tuần Giao thoa \"Cho đi và ôn tập\".",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-12/",
+   "cho_tre": true
+  },
+  {
+   "id": "khe/bat-nhi/bn1-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Gita và Upanishad nhập môn – Tuần 1: Làm mà không bám quả",
+   "mo_ta": "Bhagavad Gita, chương 2, câu 47: hãy để việc làm đúng là động cơ, không phải quả của nó. Mỗi ngày làm hết sức một việc, rồi buông kết quả.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn1-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn1-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Gita và Upanishad nhập môn – Tuần 2: Nóng lạnh qua đi",
+   "mo_ta": "Bhagavad Gita, chương 2, câu 14–15: nóng và lạnh, buồn và vui đến rồi đi. Mỗi ngày ghi một cảm giác khó chịu nhỏ và thời gian nó qua đi.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn1-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn1-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Gita và Upanishad nhập môn – Tuần 3: Tự nâng mình",
+   "mo_ta": "Bhagavad Gita, chương 6, câu 5–6: hãy tự nâng mình lên, đừng tự giẫm đạp mình; mình có thể là bạn hay kẻ thù của chính mình. Mỗi sáng nói với mình một câu động viên.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn1-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn1-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Gita và Upanishad nhập môn – Tuần 4: Cỗ xe",
+   "mo_ta": "Katha Upanishad, phần 1.3, câu 3–6: thân là cỗ xe, giác quan là ngựa, tâm là dây cương, trí năng là người đánh xe. Cả tuần quan sát một \"con ngựa\" – một thói quen của mình.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn1-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn1-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Gita và Upanishad nhập môn – Tuần 5: Tất cả được Đấng Chủ Tể bao phủ",
+   "mo_ta": "Isha Upanishad, câu 1 và 6: mọi thứ đều được Đấng Chủ Tể bao phủ; chớ thèm muốn của cải của ai; thấy mọi loài trong Tự ngã. Đọc chậm 10 phút mỗi ngày.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn1-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn1-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Gita và Upanishad nhập môn – Tuần 6: Người không ghét ai (ôn tập)",
+   "mo_ta": "Bhagavad Gita, chương 12, câu 13–14: người không ghét bỏ loài nào, hiền lành, có lòng thương. Một lần chọn thân thiện với một người khó, và ôn lại sáu thói quen của khóa.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn1-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn2-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Karma yoga và thiền theo Gita – Tuần 1: Bình thản trong thành bại",
+   "mo_ta": "Bhagavad Gita 2:48 gọi sự bình thản trước tốt và xấu là yoga. Tuần đầu của khóa Tầng 2: mỗi ngày ngồi yên 15 phút và ghi một việc thành, một việc chưa thành, cùng phản ứng của mình.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn2-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn2-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Karma yoga và thiền theo Gita – Tuần 2: Làm phần việc của mình",
+   "mo_ta": "Gita 3:5 và 3:7–8: không ai sống mà không hành động, nên hãy làm phần việc đã định cho mình. Mỗi ngày làm một việc mình hay né, có kế hoạch \"nếu… thì…\", và ngồi yên 15 phút.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn2-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn2-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Karma yoga và thiền theo Gita – Tuần 3: Chỗ ngồi và tư thế",
+   "mo_ta": "Gita 6:10–14 tả cách ngồi thiền: chỗ sạch và yên, chỗ ngồi không cao không thấp, thân, cổ, đầu thẳng và yên, ánh mắt hướng về chóp mũi. Mỗi ngày ngồi 20 phút theo những chỉ dẫn đó.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn2-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn2-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Karma yoga và thiền theo Gita – Tuần 4: Ăn ngủ điều độ",
+   "mo_ta": "Gita 6:16–17: yoga không dành cho người ăn quá nhiều hay nhịn quá mức, ngủ quá nhiều hay thức quá nhiều, mà cho người điều độ. Tuần này giữ giờ ngủ, giờ dậy đều đặn và ngồi 20 phút mỗi ngày.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn2-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn2-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Karma yoga và thiền theo Gita – Tuần 5: Tâm khó điều phục",
+   "mo_ta": "Gita 6:33–34: Arjuna nói giữ tâm khó như giữ gió. Gita 6:19: tâm người tập như ngọn đèn không lay trong chỗ kín gió. Tuần này ngồi 25 phút và tập quay về mỗi khi tâm chạy đi, không trách mình.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn2-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn2-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Karma yoga và thiền theo Gita – Tuần 6: Tập và buông",
+   "mo_ta": "Gita 6:35–36: tâm khó giữ, nhưng có thể điều phục bằng thói quen và sự tự chủ. Gita 6:26: tâm chạy đi bao nhiêu lần, đưa về bấy nhiêu lần. Tuần này ngồi 25 phút đều đặn và mỗi ngày tập chờ 10 phút trước một ham muốn nhỏ.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn2-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn2-tuan-07",
+   "khoa": "khe",
+   "tieu_de": "Karma yoga và thiền theo Gita – Tuần 7: Hành động hằng ngày",
+   "mo_ta": "Gita 3:20–21: hành động vì sự gìn giữ chung, vì điều người tốt nhất làm thì số đông sẽ noi theo. Tuần này mỗi ngày làm một việc nhỏ có ích cho người khác như một tấm gương lặng lẽ, và ngồi 25 phút.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn2-tuan-07/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn2-tuan-08",
+   "khoa": "khe",
+   "tieu_de": "Karma yoga và thiền theo Gita – Tuần 8: Ôn tập – không ai mất đi",
+   "mo_ta": "Gita 6:40: người đã gắng đi trên đường mà chưa tới vẫn không mất đi. Tuần ôn tập: ngồi 25 phút, chấm 8 thói quen của khóa, giữ 2 và lập kế hoạch 4 tuần.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn2-tuan-08/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn3-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Tự vấn: \"Ta là ai?\" – Tuần 1: Không phải cái này",
+   "mo_ta": "Brihadaranyaka Upanishad 2.3.6 dạy về Brahman bằng câu \"Không, không!\" (neti neti). Mỗi ngày ngồi 30 phút, lần lượt để ý âm thanh, cảm giác, ý nghĩ và nhận ra mỗi thứ là \"cái được biết\".",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn3-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn3-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Tự vấn: \"Ta là ai?\" – Tuần 2: Thức, mơ, ngủ sâu",
+   "mo_ta": "Chandogya Upanishad chương 8: Indra hỏi Prajapati Tự ngã là gì, và lần lượt không hài lòng với câu trả lời về giấc mơ và giấc ngủ sâu. Tuần này ngồi 30 phút và để ý những lúc chuyển giữa thức và ngủ.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn3-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn3-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Tự vấn: \"Ta là ai?\" – Tuần 3: Ngươi là cái ấy",
+   "mo_ta": "Chandogya Upanishad 6.13: người cha bảo con thả muối vào nước, rồi nếm ở mặt, ở giữa, ở đáy. Câu kết \"ngươi là cái ấy\" (tat tvam asi). Tuần này ngồi 30 phút và mỗi ngày dừng 3 lần giữa việc thường để nhận ra sự biết.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn3-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn3-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Tự vấn: \"Ta là ai?\" – Tuần 4: Tự vấn",
+   "mo_ta": "Brihadaranyaka Upanishad 3.4.2: không thể thấy người thấy của cái thấy. Chandogya 8.12.4–5: người biết \"để tôi nghe cái này\". Tuần này tập cách hỏi \"Ta là ai?\" của Ramana Maharshi, bắt đầu 10 phút rồi lên 20 phút.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn3-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn3-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Tự vấn: \"Ta là ai?\" – Tuần 5: Thực hành dài – hai con chim",
+   "mo_ta": "Mundaka Upanishad 3.1.1–2: hai con chim cùng đậu một cây, một con ăn trái, một con nhìn. Tuần này buổi tập dài 40–45 phút, có tự vấn, đi chậm và ngồi với hơi thở; có thể chia làm hai buổi.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn3-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn3-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Tự vấn: \"Ta là ai?\" – Tuần 6: Ôn tập – nghe, suy ngẫm, thiền",
+   "mo_ta": "Brihadaranyaka Upanishad 2.4.5: Tự ngã cần được thấy, được nghe, được nhận biết, được ghi nhận. Tuần ôn tập: tự chấm năm bài tập của khóa, giữ một hai bài, lập kế hoạch 4 tuần 20–30 phút mỗi ngày.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn3-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn4-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Hiện diện trong việc thường – Tuần 1: Mọi việc như dâng hiến",
+   "mo_ta": "Gita 9:26–27: một chiếc lá, một bông hoa, một trái cây, chút nước dâng với lòng thành; điều gì ngươi làm, ăn hay cho, hãy làm như dâng lên. Tuần này mỗi ngày làm trọn vẹn một việc nhỏ trong nhà như một món quà.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn4-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn4-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Hiện diện trong việc thường – Tuần 2: Làm việc suốt đời",
+   "mo_ta": "Isha Upanishad câu 2: muốn sống trăm năm ở đời thì hãy sống mà làm việc chính đáng; làm như thế, việc làm không trói buộc mình. Tuần này mỗi ngày làm trọn một việc mình hay ngại, và giữ một giờ dừng việc.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn4-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn4-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Hiện diện trong việc thường – Tuần 3: Thờ phụng bằng việc của mình",
+   "mo_ta": "Gita 18:45–46: ai làm phần việc của mình, chăm chỉ và bằng lòng, người ấy tìm ra sự toàn thiện nhờ thờ phụng bằng chính việc làm; và việc nào cũng có lỗi, như lửa nào cũng có khói. Tuần này mỗi ngày làm một khoảng việc chính 25 phút, chỉ làm một việc.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn4-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn4-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Hiện diện trong việc thường – Tuần 4: Bữa ăn",
+   "mo_ta": "Gita 3:13–14 và 4:24: ai ăn sau khi đã dâng thì không mắc lỗi; nhờ thức ăn mọi loài sống, thức ăn đến từ mưa; lễ dâng, lửa và người dâng đều là Brahman. Tuần này mỗi ngày một bữa bắt đầu bằng một lúc dừng, một lời cảm ơn và năm miếng đầu ăn chậm.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn4-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn4-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Hiện diện trong việc thường – Tuần 5: Chăm sóc người khác",
+   "mo_ta": "Gita 6:29 và 6:32: thấy Sự sống ngự trong mọi loài; người lấy chính mình làm phép so sánh mà thấy một Sự sống khắp nơi được gọi là yogi trọn vẹn. Tuần này mỗi ngày làm một việc chăm sóc với một hơi thở dừng và hai phút lắng nghe, và một việc nhỏ chăm sóc chính mình.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn4-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/bat-nhi/bn4-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Hiện diện trong việc thường – Tuần 6: Ôn tập",
+   "mo_ta": "Gita 2:50: tâm hiến mình trọn vẹn thì buông cả việc tốt lẫn việc xấu; từ thiền trọn vẹn mà có hành động trọn vẹn. Tuần này ôn lại năm thói quen của khóa, giữ hai và viết kế hoạch 4 tuần.",
+   "url": "https://tamhonkhoe.com/khe/bat-nhi/bn4-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg1-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 1 – Tuần 1: Như nước",
+   "mo_ta": "Điều tốt cao nhất giống như nước: làm lợi cho muôn vật, ở chỗ thấp, không tranh. Mỗi ngày chọn một lần nhường thay vì tranh.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg1-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg1-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 1 – Tuần 2: Để nước đục lắng trong",
+   "mo_ta": "Ai làm nước đục trong lại được? Hãy để nó yên, nó sẽ dần dần trong. Mỗi ngày ngồi yên 10 phút, không cố làm tâm lặng.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg1-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg1-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 1 – Tuần 3: Trở về tĩnh lặng",
+   "mo_ta": "Cây cỏ tươi tốt rồi trở về gốc; trở về gốc gọi là tĩnh lặng. Mỗi ngày nhận ra và ghi lại một lúc mình lắng xuống.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg1-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg1-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 1 – Tuần 4: Thắng chính mình",
+   "mo_ta": "Người thắng người khác là có sức; người thắng chính mình là mạnh mẽ; người thấy đủ là giàu. Giữ một việc nhỏ mỗi ngày và để ý một điều mình đã có đủ.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg1-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg1-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 1 – Tuần 5: Ba báu vật",
+   "mo_ta": "Hiền hòa, tiết kiệm, không tranh đứng trước người khác: ba báu vật của chương 67. Chọn một báu vật để tập cả tuần.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg1-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg1-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 1 – Tuần 6: Đầu bếp Đinh",
+   "mo_ta": "Người đầu bếp dùng một con dao mười chín năm vẫn sắc, nhờ đi theo những khe hở tự nhiên và chậm lại ở chỗ khó. Mỗi ngày làm một việc quen thật chậm, rồi ôn lại cả khóa.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg1-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg2-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 2 – Tuần 1: Cặp đối lập",
+   "mo_ta": "Hễ biết đẹp là đẹp thì đã có ý niệm về xấu. Tuần đầu của khóa Vô vi: nhận ra mình dán nhãn theo từng cặp, rồi ngồi yên 20 phút mỗi ngày mà không cần chọn phe.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg2-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg2-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 2 – Tuần 2: Chỗ trống hữu dụng",
+   "mo_ta": "Bánh xe dùng được nhờ chỗ trống ở trục, cái bát nhờ lòng rỗng, căn phòng nhờ khoảng trống bên trong. Mỗi ngày ngồi 20 phút và để lại một khoảng trống 10 phút không lịch, không điện thoại.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg2-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg2-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 2 – Tuần 3: Cong thì toàn",
+   "mo_ta": "Không tự phô nên sáng tỏ, không tự khoe nên công được nhận. Mỗi ngày ngồi 20 phút và một lần thôi tự khoe hay cãi để thắng, trong việc nhỏ và an toàn.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg2-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg2-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 2 – Tuần 4: Bớt dần mỗi ngày",
+   "mo_ta": "Người học thì mỗi ngày thêm, người theo Đạo thì mỗi ngày bớt. Mỗi ngày ngồi 25 phút với ít chỉ dẫn hơn, và bớt một việc không cần thiết.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg2-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg2-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 2 – Tuần 5: Tâm trai",
+   "mo_ta": "Nhan Hồi nhịn rượu thịt đã nhiều tháng, nhưng Khổng Tử bảo đó chưa phải \"trai của tâm\". Tâm trai là nhịn của tâm, không phải nhịn ăn. Mỗi ngày ngồi nghe 25 phút, để việc nghe dừng ở tai.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg2-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg2-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 2 – Tuần 6: Làm mà không ép",
+   "mo_ta": "Lo việc khó khi nó còn dễ, làm việc lớn khi nó còn nhỏ. Mỗi ngày ngồi 25 phút, nới bớt sự cố gắng, và làm bước nhỏ nhất của một việc mình đang ngại.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg2-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg2-tuan-07",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 2 – Tuần 7: Thực hành dài",
+   "mo_ta": "Cây lịch không ai đốn vì gỗ nó chẳng dùng được việc gì, nhờ thế mà sống lâu. Mỗi ngày một buổi 30 phút, và một khoảng nhỏ làm việc không nhằm \"có ích\".",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg2-tuan-07/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg2-tuan-08",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 2 – Tuần 8: Ôn tập",
+   "mo_ta": "Vật mềm nhất thắng vật cứng nhất; ít ai đạt tới sự dạy không lời và lợi ích của vô vi. Tuần cuối: ngồi 30 phút mỗi ngày, tự chấm bảy thói quen của khóa, giữ lại hai.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg2-tuan-08/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg3-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 3 – Tuần 1: Giấc mơ hóa bướm",
+   "mo_ta": "Trang Tử mơ thấy mình là bướm, tỉnh dậy không biết mình là người mơ thành bướm hay bướm mơ thành người. Mỗi ngày ngồi 30 phút để ý những lúc chuyển, và ghi một lần chuyển trong ngày.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg3-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg3-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 3 – Tuần 2: Khi vợ Trang Tử mất",
+   "mo_ta": "Huệ Tử đến viếng, thấy Trang Tử ngồi gõ chậu mà hát. Trang Tử kể rằng lúc đầu ông cũng đau lòng, rồi nhớ ra sống chết nối nhau như bốn mùa. Mỗi ngày ngồi 30 phút và ghi một thay đổi theo mùa trong tự nhiên.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg3-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg3-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 3 – Tuần 3: Biến hóa",
+   "mo_ta": "Bốn người bạn nhận nhau vì cùng xem sống chết là một thể. Khi Tử Dư lâm bệnh, ông nói vai trái mình có thể hóa thành con gà gáy sáng. Mỗi ngày ngồi 35 phút để ý cảm giác trong thân đổi khác, và ghi một thay đổi nhỏ của thân không cần sửa.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg3-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg3-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 3 – Tuần 4: Lửa truyền sang củi khác",
+   "mo_ta": "Khi Lão Tử mất, Tần Thất đến viếng và nói: thầy đến vì đã đến lúc sinh, thầy đi vì đã đến lúc chết; củi cháy hết mà lửa vẫn truyền đi. Mỗi ngày một buổi tập 40 phút, và một việc nhỏ tiếp nối điều mình đã học từ một người.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg3-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg3-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 3 – Tuần 5: Đọc cùng một người",
+   "mo_ta": "Lò đúc lớn và người thợ đúc: kim loại không đòi được làm thành thanh kiếm quý. Mỗi ngày ngồi 40 phút; trong tuần đọc đoạn này cùng một người tin cậy và trò chuyện 15 phút.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg3-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg3-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 3 – Tuần 6: Ôn tập",
+   "mo_ta": "Lúc sắp mất, Trang Tử không muốn đám tang linh đình: trời đất là quan quách, trăng sao là đồ tùy táng. Mỗi ngày ngồi 30–40 phút, tự chấm sáu thói quen của khóa, giữ lại hai, và lập kế hoạch bốn tuần.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg3-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg4-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 4 – Tuần 1: Tay nghề như dòng chảy",
+   "mo_ta": "Người gù bắt ve tập giữ hai, ba rồi năm viên bi trên đầu sào; người thợ già làm bánh xe không chậm quá, không nhanh quá. Mỗi ngày luyện một phần nhỏ của một kỹ năng, 5–10 phút.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg4-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg4-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 4 – Tuần 2: Ngàn dặm bắt đầu từ một bước",
+   "mo_ta": "Đạo Đức Kinh chương 64: việc còn nhỏ thì dễ lo, cây lớn mọc từ mầm nhỏ, đường xa bắt đầu từ một bước chân. Mỗi ngày lo một việc khi nó còn nhỏ, và viết một câu \"nếu… thì…\" cho bước đầu của một việc lớn.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg4-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg4-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 4 – Tuần 3: Biết đủ",
+   "mo_ta": "Đạo Đức Kinh chương 44 hỏi danh với thân, thân với của, cái nào quý hơn; chương 46 nói cái đủ của người biết đủ là cái đủ bền lâu. Mỗi ngày một lần dừng lại và nói \"đủ rồi\", tối ghi một điều đã đủ.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg4-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg4-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 4 – Tuần 4: Công việc",
+   "mo_ta": "Người chơi cược bằng thẻ thì chơi hay, cược bằng vàng thì rối trí; người ta hay làm hỏng việc lúc sắp thành. Mỗi ngày đặt \"món cược\" xuống một phút trước một việc quan trọng, và cẩn thận ở bước cuối như ở bước đầu.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg4-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg4-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 4 – Tuần 5: Gia đình",
+   "mo_ta": "Đạo Đức Kinh chương 54: Đạo nuôi trong chính mình rồi mới thấy ở gia đình, xóm làng; chương 81: càng cho người khác, mình càng có thêm. Mỗi ngày làm một việc cho người trong nhà mà không giữ sổ công.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg4-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/dao-giao/dg4-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Đạo giáo 4 – Tuần 6: Ôn tập",
+   "mo_ta": "Trang Tử chương III: đời có hạn mà điều biết thì vô hạn; Đạo Đức Kinh chương 9: thà để bình vơi còn hơn bưng khi đã đầy, việc xong thì lui. Bớt một cam kết trong tuần, tự chấm sáu thói quen của khóa, giữ hai và lập kế hoạch bốn tuần.",
+   "url": "https://tamhonkhoe.com/khe/dao-giao/dg4-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt1-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 1 – Tuần 1: Shema",
+   "mo_ta": "Phục truyền 6:4–9, đoạn Shema \"Hãy nghe, hỡi Israel\". Mỗi ngày đọc chậm 10 phút, chọn một chữ và ghi một dòng. Khóa mô tả, không hướng dẫn giữ luật.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt1-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt1-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 1 – Tuần 2: Yêu người lân cận",
+   "mo_ta": "Lê-vi 19:17–18 và 19:33–34: yêu người lân cận và người ngoại kiều như chính mình. Mỗi ngày đọc chậm và làm một việc tử tế với người ở gần.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt1-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt1-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 1 – Tuần 3: Ngày nghỉ",
+   "mo_ta": "Sáng thế 2:1–3 và Phục truyền 5:12–15: hai lý do của ngày Shabbat, nhớ công trình tạo dựng và nhớ ngày được giải phóng. Một khoảng nghỉ có chủ ý trong tuần. Khóa mô tả, không hướng dẫn giữ Shabbat theo luật.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt1-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt1-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 1 – Tuần 4: Nếu không phải bây giờ",
+   "mo_ta": "Pirkei Avot, chương I, đoạn 14: ba câu hỏi của Hillel. Mỗi ngày trả lời một câu hỏi bằng một dòng, và trong tuần làm ngay một việc đã hoãn.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt1-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt1-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 1 – Tuần 5: Không phải làm xong, nhưng không được bỏ",
+   "mo_ta": "Pirkei Avot, chương II: lời thầy Tarfon \"ngày thì ngắn, việc thì nhiều\" và \"bổn phận của ngươi không phải là làm xong công việc, nhưng ngươi cũng không được bỏ dở\". Mỗi ngày 10 phút cho một việc dài hạn.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt1-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt1-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 1 – Tuần 6: Công bằng, nhân hậu, khiêm tốn",
+   "mo_ta": "Mi-chê 6:6–8: \"chỉ là làm điều công chính, yêu điều nhân hậu, và bước đi khiêm tốn với Thiên Chúa của ngươi\". Chọn một trong ba để tập trong tuần, và ôn lại cả khóa.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt1-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt2-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 2 – Tuần 1: Ai là người khôn ngoan",
+   "mo_ta": "Pirkei Avot, chương IV, đoạn 1: \"Ai là người khôn ngoan? Người học hỏi từ mọi người.\" Mở đầu khóa Mussar: chấm bảy đức tính, lập sổ buổi tối, và mỗi ngày học một điều từ một người.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt2-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt2-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 2 – Tuần 2: Đón mọi người niềm nở",
+   "mo_ta": "Pirkei Avot, chương I, đoạn 15: lời thầy Shammai \"hãy nói ít mà làm nhiều, và đón mọi người với gương mặt vui vẻ\". Mỗi ngày ba lời chào trọn vẹn, và một lần hứa ít mà làm nhiều.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt2-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt2-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 2 – Tuần 3: Đừng vội phán xét",
+   "mo_ta": "Pirkei Avot II,5 (nhiều bản đánh số 2:4): \"chớ xét đoán người lân cận cho tới khi ngươi đứng vào chỗ của người ấy\", và I,6: \"hãy xét mọi người trên bàn cân công đức\". Mỗi ngày tìm hai cách giải thích khác cho một điều làm mình bực.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt2-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt2-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 2 – Tuần 4: Tôn trọng người khác",
+   "mo_ta": "Pirkei Avot IV,15 (nhiều bản đánh số 4:12): \"Hãy để danh dự của học trò ngươi quý với ngươi như danh dự của chính ngươi.\" Mỗi ngày một việc tôn trọng cụ thể dành cho người ở dưới hay ngang hàng với mình.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt2-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt2-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 2 – Tuần 5: Thận trọng",
+   "mo_ta": "Mesillat Yesharim, chương 2: thận trọng là xem xét việc mình làm có tốt hay không, thay vì \"đi theo đà thói quen như người mù trong bóng tối\". Mỗi ngày ba lần dừng lại trước một việc làm theo thói quen.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt2-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt2-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 2 – Tuần 6: Nhiệt thành",
+   "mo_ta": "Mesillat Yesharim, chương 6: nhiệt thành là bắt tay sớm vào việc lành và làm cho xong; và danh sách lời viện cớ quen thuộc của người lười. Mỗi ngày làm một việc tốt đã chọn ở lúc sớm nhất có thể, và ghi lại lời viện cớ của chính mình.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt2-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt2-tuan-07",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 2 – Tuần 7: Khiêm nhường",
+   "mo_ta": "Pirkei Avot IV,4: \"Hãy hết sức khiêm hạ trong tinh thần\", và Mesillat Yesharim, chương 22: không hiền nhân nào không sai, và điều mình có là để giúp người khác. Mỗi ngày học từ người khác, nhận một lỗi, hoặc dùng một điểm mạnh để giúp ai đó.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt2-tuan-07/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt2-tuan-08",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 2 – Tuần 8: Ôn tập – tính sổ như người buôn",
+   "mo_ta": "Mesillat Yesharim, chương 3: mỗi ngày cân nhắc đường lối của mình như người buôn lớn xem lại việc buôn bán, vào giờ cố định. Chấm lại bảy đức tính, chọn hai để giữ, và lập kế hoạch bốn tuần.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt2-tuan-08/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt3-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 3 – Tuần 1: Một người ngay thẳng",
+   "mo_ta": "Gióp 1–2: một người trọn lòng và ngay thẳng mất tài sản, con cái và sức khỏe; ba người bạn đến ngồi với ông bảy ngày không nói. Mỗi ngày đọc chậm, ngồi 25 phút và ghi một câu hỏi mà không vội trả lời.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt3-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt3-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 3 – Tuần 2: Gióp lên tiếng",
+   "mo_ta": "Gióp 7:11 và 23:3–9: \"tôi sẽ không giữ miệng mình\". Lời than của Gióp và cách truyền thống Do Thái nhìn lời nói lúc đau khổ. Ba buổi viết lời than 10 phút về một chuyện khó vừa sức, các ngày khác ngồi 25 phút.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt3-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt3-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 3 – Tuần 3: Những người bạn",
+   "mo_ta": "Gióp 4:3–8 và 16:2–5: Ê-li-pha giải thích khổ đau của Gióp, Gióp gọi các bạn là \"những người an ủi tồi\". Mỗi ngày ngồi 25 phút và một lần lắng nghe ít nhất 3 phút mà không khuyên, không giải thích.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt3-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt3-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 3 – Tuần 4: Tiếng nói từ cơn gió lốc",
+   "mo_ta": "Gióp 38:1–7: \"Ngươi ở đâu khi Ta đặt nền trái đất?\" Thiên Chúa đáp Gióp bằng những câu hỏi về trời đất. Ba lần đi bộ 15 phút để ý điều lớn lao, các ngày khác ngồi 30 phút.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt3-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt3-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 3 – Tuần 5: Lời đáp của Gióp",
+   "mo_ta": "Gióp 42:1–6: \"Trước kia tôi nghe nói về Ngài bằng tai; nhưng nay mắt tôi đã thấy Ngài.\" Một câu dịch được nhiều cách. Mỗi ngày ngồi 30 phút; một buổi đọc cùng một người tin cậy trong tuần.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt3-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt3-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 3 – Tuần 6: Ôn tập – cầu nguyện cho bạn, ăn bánh cùng nhau",
+   "mo_ta": "Gióp 42:7–11: Thiên Chúa nói các bạn đã không nói đúng về Ngài; Gióp cầu nguyện cho các bạn; người thân đến ăn bánh và an ủi ông. Ôn lại sáu thói quen của khóa, giữ hai, và một lần đến thăm hay nhắn hỏi một người đang gặp chuyện khó.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt3-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt4-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 4 – Tuần 1: Ngày thứ bảy, một niềm vui",
+   "mo_ta": "Xuất hành 31:16–17 gọi ngày sa-bát là dấu hiệu; Ê-sai 58:13–14 gọi ngày ấy là niềm vui thích. Mô tả một tối thứ Sáu trong gia đình Do Thái. Cả nhà chuẩn bị trước và có một buổi nghỉ chung trong tuần. Khóa mô tả, không hướng dẫn giữ Shabbat.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt4-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt4-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 4 – Tuần 2: Nghỉ cho cả người làm",
+   "mo_ta": "Xuất hành 23:12: ngày thứ bảy để cả gia súc, con của người tớ gái và người khách lạ được lại sức. Cả nhà xem ai nghỉ ít nhất, đổi một việc nhà, và tôn trọng giờ nghỉ của người làm cho mình.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt4-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt4-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 4 – Tuần 3: Mở tay cho người nghèo",
+   "mo_ta": "Phục truyền 15:7–11: chớ cứng lòng, chớ nắm chặt tay. Tzedakah, gốc chữ là \"công bằng\", và tám bậc cho đi của Maimonides (tóm ý). Cả nhà lập một hộp chia sẻ và cùng quyết định nơi gửi.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt4-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt4-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 4 – Tuần 4: Chừa góc ruộng",
+   "mo_ta": "Lê-vi 19:9–10 và Phục truyền 24:19: chớ gặt hết góc ruộng, chớ quay lại lấy bó lúa bỏ quên. Mỗi ngày chừa một phần cho người khác, và cho theo cách giữ thể diện cho người nhận.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt4-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt4-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 4 – Tuần 5: Bữa ăn chung",
+   "mo_ta": "Pirkei Avot I,5: hãy để nhà ngươi mở rộng cửa, để người nghèo là người trong nhà. Bàn ăn trong truyền thống Do Thái: lời chúc tụng sau bữa ăn, lời Torah bên bàn ăn, tiếp khách. Mỗi tuần hai bữa ăn chung không màn hình, và một lần mời khách.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt4-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/do-thai-giao/dt4-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Do Thái giáo 4 – Tuần 6: Ôn tập – bài ca cho ngày sa-bát",
+   "mo_ta": "Thi thiên 92:1–5, \"bài ca cho ngày sa-bát\": cảm tạ buổi sáng, nhớ lòng thành tín ban đêm. Ôn lại sáu thói quen của khóa, giữ hai, và viết kế hoạch 4 tuần cho cả nhà.",
+   "url": "https://tamhonkhoe.com/khe/do-thai-giao/dt4-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg1-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 1 – Tuần 1: Chương Mở đầu",
+   "mo_ta": "Al-Fatihah, chương đầu tiên của Qur'an, bảy câu ngắn. Mỗi ngày đọc chậm 10 phút, chọn một chữ và ghi một dòng. Khóa mô tả, không hướng dẫn nghi lễ.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg1-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg1-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 1 – Tuần 2: Năm trụ cột (mô tả)",
+   "mo_ta": "Năm trụ cột của Hồi giáo được mô tả theo hadith Jibril, và câu Qur'an 2:177: đạo đức không phải là quay mặt về hướng đông hay hướng tây. Mô tả, không hướng dẫn nghi lễ.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg1-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg1-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 1 – Tuần 3: Biết ơn",
+   "mo_ta": "Qur'an 14:7 và 14:34: \"Nếu các ngươi biết ơn, TA sẽ ban thêm\"; ân huệ nhiều tới mức đếm không xiết. Và một hadith: ai không cảm ơn người thì không biết ơn Allah. Mỗi tối ghi một điều biết ơn, mỗi tuần cảm ơn hai người.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg1-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg1-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 1 – Tuần 4: Nhẫn nại, trong sức mình",
+   "mo_ta": "Chương 103 (Al-'Asr): \"khuyên bảo nhau kiên nhẫn\"; và Qur'an 2:286: \"Allah không bắt một linh hồn vác gánh nặng quá khả năng của nó.\" Mỗi ngày tách việc trong sức và quá sức, và làm một bước nhỏ cho một việc khó.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg1-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg1-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 1 – Tuần 5: Để nhận biết lẫn nhau",
+   "mo_ta": "Qur'an 49:13: con người được làm thành các dân tộc và bộ lạc \"để các ngươi nhận biết lẫn nhau\". Một cuộc trò chuyện để hiểu một người khác văn hóa, khác vùng hay khác thế hệ.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg1-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg1-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 1 – Tuần 6: Việc nhỏ đều đặn (và ôn tập)",
+   "mo_ta": "Qur'an 99:7–8: việc tốt dù nhẹ bằng hạt cải cũng sẽ được thấy; và hadith Bukhari 6464: việc được Allah yêu nhất là việc làm đều đặn, dù nhỏ. Giữ một việc nhỏ 6/7 ngày, rồi ôn lại sáu tuần.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg1-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg2-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 2 – Tuần 1: Lòng an bình khi tưởng nhớ",
+   "mo_ta": "Qur'an 13:28: chỉ với sự tưởng nhớ Allah mà lòng được thỏa. Tuần đầu của khóa mô tả dhikr và nhịp ngày: đọc chậm, ngồi im 10 phút, một nhịp dừng trung tính trong ngày.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg2-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg2-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 2 – Tuần 2: Hãy nhớ đến Ta",
+   "mo_ta": "Qur'an 2:152 (\"hãy nhớ TA; TA sẽ nhớ các ngươi trở lại. Và hãy biết ơn TA\") và 33:41–42 (tưởng nhớ thật nhiều, sáng và chiều). Mô tả các câu dhikr thường gặp; thêm nhịp dừng buổi sáng, mỗi nhịp kèm một điều biết ơn.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg2-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg2-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 2 – Tuần 3: Năm lần cầu nguyện (mô tả)",
+   "mo_ta": "Mô tả năm lần lễ nguyện Salah mỗi ngày, qua Qur'an 11:114 (\"hai đầu mút của ban ngày và một số giấc ban đêm\"), 29:45 và hadith về dòng sông trước cửa nhà (Bukhari 528, tóm ý). Mô tả, không hướng dẫn nghi lễ; thêm nhịp dừng trung tính buổi tối.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg2-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg2-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 2 – Tuần 4: Dhikr trong hadith",
+   "mo_ta": "Qur'an 2:186 (\"TA rất gần\") và hai hadith về dhikr (Bukhari 6407, 7405; tóm ý): người tưởng nhớ và người không tưởng nhớ như người sống và người chết; Allah ở cùng người tưởng nhớ Ngài. Ngồi im tăng lên 15 phút.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg2-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg2-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 2 – Tuần 5: Nhịp ngày của người tìm hiểu",
+   "mo_ta": "Qur'an 3:190–191: sự luân chuyển của đêm và ngày là dấu hiệu cho người hiểu biết, những người tưởng nhớ Allah lúc đứng, lúc ngồi và lúc nằm. Tuần này bạn tự đặt nhịp ngày của mình bằng kế hoạch \"nếu… thì…\", và một lần mỗi ngày nhìn trời.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg2-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg2-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 2 – Tuần 6: Thứ Sáu và cộng đồng",
+   "mo_ta": "Qur'an 62:9–10: khi có lời gọi lễ nguyện ngày thứ Sáu, hãy đến tưởng nhớ Allah và tạm gác việc mua bán; xong lễ, hãy tản ra đi tìm thiên lộc và nhớ Allah thật nhiều. Mô tả lễ Jumu'ah; tuần này dành một khoảng thời gian cho cộng đồng và một khoảng tạm gác việc mua bán.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg2-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg2-tuan-07",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 2 – Tuần 7: Kiên trì",
+   "mo_ta": "Qur'an 2:153 (\"hãy cầu xin sự giúp đỡ bằng sự kiên nhẫn và lễ nguyện Salah\") và 94:5–6 (\"sự dễ dàng đi đôi với sự khó khăn\"). Giữ nhịp ngày qua những ngày khó: một phiên bản tối thiểu, và không bỏ hai ngày liền.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg2-tuan-07/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg2-tuan-08",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 2 – Tuần 8: Ôn tập",
+   "mo_ta": "Qur'an 7:205: tưởng nhớ trong tâm khảm, khiêm tốn, không lớn tiếng, vào buổi sáng và buổi tối. Tự chấm tám thói quen của khóa, giữ hai, và viết kế hoạch 4 tuần.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg2-tuan-08/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg3-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 3 – Tuần 1: Cây sáo sậy",
+   "mo_ta": "Mười sáu câu mở đầu sách Masnavi của Rumi: cây sáo sậy than nỗi xa cách bãi lau quê nhà. Đọc chậm thơ mỗi sáng, ngồi im 20 phút lắng nghe âm thanh quanh mình.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg3-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg3-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 3 – Tuần 2: Xa cách và trở về",
+   "mo_ta": "Qur'an 2:156 (\"chúng tôi là của Allah và chúng tôi sẽ trở về với Ngài\") và đoạn Masnavi về chiếc bình không bao giờ đầy của lòng tham. Một ngày trong tuần không mua thêm thứ gì ngoài đồ thiết yếu.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg3-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg3-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 3 – Tuần 3: Tình yêu",
+   "mo_ta": "Đoạn Masnavi ca ngợi tình yêu, \"vị thầy thuốc chữa kiêu căng và tự phụ\", và Qur'an 3:31 về tình yêu với Allah. Ngồi im tăng lên 25 phút; mỗi ngày biến tình yêu thành một việc làm cụ thể.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg3-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg3-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 3 – Tuần 4: Buông cái tôi",
+   "mo_ta": "Chuyện người gõ cửa nhà bạn (\"Không có chỗ cho hai cái 'tôi' trong một nhà\") và tấm gương phải được lau gỉ trong Masnavi. Mỗi ngày một việc tốt không ai biết; ngồi im 25 phút.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg3-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg3-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 3 – Tuần 5: Rumi trong truyền thống Hồi giáo",
+   "mo_ta": "Rumi là một học giả Hồi giáo; Shams thành Tabriz; dòng Mevlevi và nghi lễ sema (mô tả); vì sao nhiều câu \"Rumi\" trên mạng đã mất bối cảnh Hồi giáo. Qur'an 50:16 và đoạn Masnavi \"đừng đi đường này một mình\".",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg3-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg3-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 3 – Tuần 6: Ôn tập",
+   "mo_ta": "Chuyện con voi trong phòng tối trong Masnavi: mắt giác quan như lòng bàn tay, không nắm được trọn vật; \"hãy im lặng, để nghe Ngài nói\". Tự chấm sáu thói quen của khóa, giữ hai, lập kế hoạch bốn tuần.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg3-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg4-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 4 – Tuần 1: Zakat dành cho ai",
+   "mo_ta": "Qur'an 9:60 kể tám nhóm người được nhận zakat; 2:262–263 dạy cho đi mà không kể ơn, và lời nói tử tế tốt hơn của bố thí kèm lời làm tổn thương. Mô tả zakat; tuần này một việc cho đi trong sức mình, không nhắc lại.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg4-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg4-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 4 – Tuần 2: Ramadan, tháng của Qur'an",
+   "mo_ta": "Qur'an 97:1–5: Đêm Định Mệnh, đêm Qur'an được ban xuống, tốt hơn một ngàn tháng. Mô tả tháng Ramadan: nhịn từ rạng đông tới hoàng hôn, bữa suhur và iftar, đọc Qur'an, Eid al-Fitr. Tuần này: một khoảng đọc chậm buổi tối, và một bài tập tiết chế nhẹ tùy chọn cho người lớn khỏe mạnh.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg4-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg4-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 4 – Tuần 3: Giữ lời nói, và người được miễn",
+   "mo_ta": "Một hadith dạy rằng ai nhịn ăn mà không bỏ lời nói dối thì việc nhịn ấy không có giá trị; Qur'an 49:12 dạy tránh nghi kỵ, dò xét, nói xấu nhau. Tóm lại những người được miễn nhịn chay. Tuần này: giữ một thói quen lời nói.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg4-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg4-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 4 – Tuần 4: Cha mẹ và người thân",
+   "mo_ta": "Qur'an 17:23–24: ăn ở tử tế với cha mẹ, khi cha mẹ già chớ nói tiếng vô lễ, hãy nói lời tôn kính, khiêm nhường và cầu xin cho cha mẹ như cha mẹ đã chăm mình lúc bé. Tuần này: ba lần hỏi thăm và một việc giúp cho cha mẹ hay một người lớn tuổi trong nhà.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg4-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg4-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 4 – Tuần 5: Láng giềng và người lỡ đường",
+   "mo_ta": "Qur'an 4:36 kể một vòng người cần được đối xử tử tế, từ cha mẹ, bà con tới xóm giềng gần xa, bạn bên cạnh và người lỡ đường xa, và nói Allah không yêu kẻ tự phụ, khoe khoang. Tuần này: biết tên một người hàng xóm, giúp một việc nhỏ, và tử tế với một người đang xa nhà.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg4-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/hoi-giao/hg4-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Hồi giáo 4 – Tuần 6: Ôn tập – cho mà không mong đền ơn",
+   "mo_ta": "Qur'an 76:8–9: vì thương yêu Allah, họ chu cấp thực phẩm cho người nghèo, trẻ mồ côi và tù binh, và nói không mong đền ơn hay cảm tạ. Tuần ôn tập: tự chấm bảy thói quen của khóa, giữ hai, viết kế hoạch bốn tuần.",
+   "url": "https://tamhonkhoe.com/khe/hoi-giao/hg4-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk1-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 1 – Tuần 1: Trong tay và ngoài tay",
+   "mo_ta": "Epictetus mở sách Cẩm nang bằng một phép phân loại: điều thuộc quyền ta và điều không. Mỗi ngày 10–15 phút, phân loại ba nỗi lo.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk1-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk1-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 1 – Tuần 2: Thời gian là của ta",
+   "mo_ta": "Seneca viết cho bạn: không có gì là của ta, ngoại trừ thời gian. Mỗi ngày giữ một khoảng thời gian cho một việc mình chọn.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk1-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk1-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 1 – Tuần 3: Khổ trong tưởng tượng",
+   "mo_ta": "Seneca: ta khổ trong tưởng tượng thường hơn trong thực tế. Mỗi tuần chấm khả năng xảy ra cho ba nỗi lo, rồi xem lại.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk1-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk1-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 1 – Tuần 4: Chuẩn bị buổi sáng",
+   "mo_ta": "Marcus Aurelius bắt đầu ngày bằng cách đoán trước những va chạm sẽ gặp. Mỗi sáng 5 phút chuẩn bị, mỗi tối 1 phút đánh dấu.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk1-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk1-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 1 – Tuần 5: Người \"bên dưới\"",
+   "mo_ta": "Seneca viết về cách đối xử với người phục vụ mình. Mỗi ngày một hành động tôn trọng người đang phục vụ bạn.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk1-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk1-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 1 – Tuần 6: Xét mình buổi tối",
+   "mo_ta": "Mỗi tối, Seneca xem lại cả ngày của mình với ba câu hỏi, không giấu và không tự hành hạ. 5–10 phút trước khi ngủ.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk1-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk2-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 2 – Tuần 1: Điều thuộc về ta",
+   "mo_ta": "Epictetus chia việc rèn luyện thành ba lĩnh vực: mong muốn, hành động và phán đoán. Mỗi tối 20–25 phút ghi nhật ký ba cột.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk2-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk2-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 2 – Tuần 2: Không phải sự việc, mà ý nghĩ về nó",
+   "mo_ta": "Kỷ luật phán đoán: trước khi tin một ý nghĩ, tách nó khỏi sự việc. Mỗi ngày ghi một tình huống theo ba cột: sự việc, ý nghĩ đầu tiên, cách nghĩ khác.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk2-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk2-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 2 – Tuần 3: Nơi ẩn náu bên trong",
+   "mo_ta": "Marcus Aurelius viết rằng không cần đi xa để nghỉ: có thể lui vào trong mình bất cứ lúc nào. Mỗi ngày ba lần lui vào trong 2 phút, cùng hai câu nguyên tắc ngắn.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk2-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk2-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 2 – Tuần 4: Đọc ít mà sâu",
+   "mo_ta": "Seneca khuyên bạn mình đọc ít tác giả mà đọc kỹ, và mỗi ngày giữ lại một ý. Mỗi ngày chép tay một câu và ghi lại câu ấy đã dùng vào việc gì.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk2-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk2-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 2 – Tuần 5: Tập thiếu thốn nhẹ",
+   "mo_ta": "Seneca khuyên tự chọn vài ngày sống giản dị để thấy điều mình sợ không đáng sợ như tưởng. Hai ngày giản dị trong tuần, không động tới ăn uống và giấc ngủ.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk2-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk2-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 2 – Tuần 6: Hành động vì cái chung",
+   "mo_ta": "Kỷ luật hành động: Marcus Aurelius tự nhắc mình giữ sự giản dị, tử tế và giúp người. Mỗi ngày một việc nhỏ cho người khác trong vai trò của mình, và một phẩm chất để tập.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk2-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk2-tuan-07",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 2 – Tuần 7: Bám chấp và mất mát",
+   "mo_ta": "Epictetus ví điều ta yêu quý như trái vả được cho theo mùa. Mỗi tối ghi một điều mình quý đang 'được cho mượn' và một cách trân trọng nó hôm nay.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk2-tuan-07/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk2-tuan-08",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 2 – Tuần 8: Ôn tập",
+   "mo_ta": "Đọc lại nhật ký bảy tuần, tự chấm ba kỷ luật, và chọn cho mỗi kỷ luật một thói quen nhỏ để giữ lâu dài.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk2-tuan-08/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk3-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 3 – Tuần 1: Tuổi già và từng ngày",
+   "mo_ta": "Seneca nhận ra mình đã già khi về thăm nhà ở quê, và rút ra một thói quen: mỗi tối khép lại ngày như một vòng đời trọn vẹn. Mỗi tối viết 'Hôm nay tôi đã sống' và ba dòng nhìn lại.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk3-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk3-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 3 – Tuần 2: Nỗi sợ trước điều chưa đến",
+   "mo_ta": "Lucilius lo về một vụ kiện; Seneca khuyên đo nỗi sợ thay vì để nó lớn dần, và gỡ 'mặt nạ' khỏi sự việc. Mỗi ngày đo một nỗi lo thường ngày theo bốn cột.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk3-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk3-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 3 – Tuần 3: Đời ngắn",
+   "mo_ta": "Seneca thấy thời gian bay nhanh khi nhìn lại, và xin triết học dạy mình rằng đời tốt không tùy vào độ dài mà tùy vào cách dùng. Ghi lại một ngày của mình theo từng giờ, rồi mỗi ngày dành 30 phút cho một điều quan trọng.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk3-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk3-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 3 – Tuần 4: Mọi thứ trôi qua",
+   "mo_ta": "Marcus Aurelius nhắc mình rằng mọi thứ biến mất nhanh, và sống chết, vinh nhục không làm con người tốt hơn hay xấu đi. Mỗi ngày quan sát một điều đang thay đổi và làm một việc cho trọn vẹn.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk3-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk3-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 3 – Tuần 5: Những người đã đi trước",
+   "mo_ta": "Marcus Aurelius nhớ tới những người đã đi trước, và ví một đời trọn vẹn như quả ô liu chín rụng, cảm ơn cái cây đã nuôi nó. Viết một lá thư cảm ơn không gửi cho một người đi trước, và tiếp nối một điều họ để lại.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk3-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk3-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 3 – Tuần 6: Ôn tập",
+   "mo_ta": "Nhìn lại năm tuần với Seneca và Marcus Aurelius: khép lại ngày, đo nỗi lo, dùng thời gian, nhìn sự thay đổi, biết ơn người đi trước. Tự chấm năm thói quen, chọn hai để giữ, và viết thư cho chính mình một năm sau.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk3-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk4-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 4 – Tuần 1: Dậy để làm việc của người",
+   "mo_ta": "Marcus Aurelius tự nhắc mình mỗi sáng: ta dậy để làm công việc của một con người, và cũng cần nghỉ. Mỗi sáng gọi tên một việc mình làm cho người khác hôm nay; mỗi tối có một khoảng nghỉ tách khỏi việc.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk4-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk4-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 4 – Tuần 2: Giận dữ",
+   "mo_ta": "Seneca viết: phương thuốc lớn nhất cho cơn giận là trì hoãn, và với điều người khác kể lại thì nên chậm tin. Mỗi ngày tập một lần hoãn phản ứng khi bực, ở nhà hay ở chỗ làm.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk4-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk4-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 4 – Tuần 3: Người làm cùng ta",
+   "mo_ta": "Seneca đề nghị đánh giá người theo tính cách chứ không theo việc họ làm, và nói rằng bạn bè có thể ở ngay trong nhà mình. Mỗi ngày, nhìn một người làm cùng mình như một con người, không chỉ như một chức danh.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk4-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk4-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 4 – Tuần 4: Gia đình",
+   "mo_ta": "Marcus Aurelius nhắc mình yêu thật lòng những người sống cùng mình; Epictetus dạy rằng bổn phận đo bằng các mối quan hệ. Mỗi ngày làm một việc mà vai của mình trong nhà đòi hỏi, và dành 10 phút ở bên người nhà trọn vẹn.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk4-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk4-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 4 – Tuần 5: Những vòng tròn quan tâm",
+   "mo_ta": "Hierocles hình dung mỗi người đứng giữa nhiều vòng tròn, từ bản thân, gia đình tới cả loài người, và việc của ta là kéo các vòng lại gần tâm hơn. Mỗi ngày làm một việc nhỏ cho một người ở vòng ngoài.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk4-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/khac-ky/kk4-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Khắc kỷ 4 – Tuần 6: Ôn tập",
+   "mo_ta": "Đọc lại hai lời nhắc của Marcus Aurelius về công việc và về những người sống cùng mình. Tự chấm năm thói quen của khóa, giữ lại hai thói quen hợp với nhịp sống của mình.",
+   "url": "https://tamhonkhoe.com/khe/khac-ky/kk4-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt1-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 1 – Tuần 1: Người chăn",
+   "mo_ta": "Thi thiên 23: \"Đức Giê-hô-va là Đấng chăn giữ tôi: tôi sẽ chẳng thiếu thốn gì.\" Làm quen bốn bước của lectio divina: đọc, suy niệm, đáp lời, lặng yên. Mỗi ngày đọc chậm 10 phút.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt1-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt1-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 1 – Tuần 2: Các mối phúc",
+   "mo_ta": "Ma-thi-ơ 5:3–9: \"Phước cho những kẻ làm cho người hòa thuận.\" Đọc chậm bảy câu mở đầu Bài giảng trên núi theo bốn bước, và ghi một dòng sau mỗi lần đọc.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt1-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt1-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 1 – Tuần 3: Kinh Lạy Cha (mô tả)",
+   "mo_ta": "Ma-thi-ơ 6:9–13, lời cầu nguyện Chúa Giêsu dạy các môn đồ. Bài mô tả và đọc chậm từng câu; đọc thành lời cầu là tùy chọn, dành cho người tin.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt1-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt1-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 1 – Tuần 4: Người Samari nhân hậu",
+   "mo_ta": "Lu-ca 10:25–37: \"Ai là người lân cận tôi?\" Đọc chậm dụ ngôn người Sa-ma-ri theo bốn bước, rồi trong tuần làm một việc giúp một người lạ, trong giới hạn an toàn.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt1-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt1-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 1 – Tuần 5: Đừng lo lắng",
+   "mo_ta": "Ma-thi-ơ 6:25–34: \"Hãy xem loài chim trời… Hãy ngắm xem những hoa huệ ngoài đồng.\" Đọc chậm theo bốn bước; một lần trong tuần viết ra ba nỗi lo rồi đọc lại đoạn kinh. Bài không thay cho điều trị lo âu.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt1-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt1-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 1 – Tuần 6: Tình yêu là gì (và ôn tập)",
+   "mo_ta": "1 Cô-rinh-tô 13:4–7: \"Tình yêu thương hay nhịn nhục; tình yêu thương hay nhân từ.\" Chọn một đức tính để tập cả tuần, rồi tự chấm sáu tuần đọc chậm và giữ lại hai thói quen.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt1-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt2-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 2 – Tuần 1: Hiện diện trong việc thường",
+   "mo_ta": "Brother Lawrence, một tu sĩ làm bếp ở Paris thế kỷ 17, dạy rằng có thể sống trong sự hiện diện của Thiên Chúa ngay giữa việc thường. Mỗi ngày ngồi im 10 phút và làm một việc nhỏ cho trọn.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt2-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt2-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 2 – Tuần 2: Đời sống nội tâm",
+   "mo_ta": "Gương Chúa Giêsu, quyển II chương 1: Nước Thiên Chúa ở trong lòng. Mỗi ngày ngồi im 12 phút và để ý lúc mình bị việc bên ngoài kéo đi.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt2-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt2-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 2 – Tuần 3: Vào phòng, đóng cửa",
+   "mo_ta": "Ma-thi-ơ 6:5–8: cầu nguyện kín đáo, không cần nhiều lời; và lời khuyên của Brother Lawrence khi ý nghĩ lang thang. Mỗi ngày ngồi im 15 phút ở một chỗ cố định.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt2-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt2-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 2 – Tuần 4: Lòng lắng yên",
+   "mo_ta": "Thi thiên 131, ba câu ngắn về một linh hồn êm dịu như em bé đã thôi bú nằm bên mẹ. Mỗi ngày ngồi im 15 phút, tăng dần lên 20 phút.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt2-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt2-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 2 – Tuần 5: Lời cầu ngắn",
+   "mo_ta": "Lu-ca 18:9–14, dụ ngôn người Pha-ri-si và người thâu thuế. Lời cầu một câu của người thâu thuế là gốc của nhiều lời cầu ngắn trong truyền thống Kitô giáo. Mỗi ngày ngồi im 20 phút với một câu ngắn.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt2-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt2-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 2 – Tuần 6: Nhịp cầu nguyện trong ngày",
+   "mo_ta": "Brother Lawrence: không cần việc lớn, chỉ cần thỉnh thoảng nâng lòng lên; và lời Phao-lô \"cầu nguyện không thôi\". Mỗi sáng ngồi im 20 phút, trong ngày dừng ba nhịp ngắn, tối nhìn lại.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt2-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt2-tuan-07",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 2 – Tuần 7: Khô khan và kiên trì",
+   "mo_ta": "Gương Chúa Giêsu II.9 và Brother Lawrence nói về những lúc cầu nguyện thấy khô khan, không còn cảm giác gì. Mỗi ngày ngồi im 20 phút, kể cả những ngày khô. Bài có phần phân biệt khô khan với trầm cảm.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt2-tuan-07/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt2-tuan-08",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 2 – Tuần 8: Ôn tập",
+   "mo_ta": "Brother Lawrence: phụng sự trong tự do, không ép mình. Tuần cuối ngồi im 25 phút, tự chấm 7 thói quen của khóa, giữ lại 2 và viết kế hoạch 4 tuần.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt2-tuan-08/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt3-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 3 – Tuần 1: Đám mây không biết",
+   "mo_ta": "Sách Đám mây không biết (thế kỷ 14) dạy rằng khi cầu nguyện, người ta không nắm được Thiên Chúa bằng trí hiểu, mà chỉ gặp một bóng tối, một \"đám mây không biết\". Mỗi ngày ngồi im 25 phút, không cố hình dung điều gì.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt3-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt3-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 3 – Tuần 2: Yêu được, nghĩ không tới",
+   "mo_ta": "Đám mây không biết chương 5 và 6: đặt một \"đám mây quên lãng\" bên dưới mình, vì Thiên Chúa \"yêu được, nhưng nghĩ không tới\". Mỗi ngày ngồi im 25 phút, để các ý nghĩ đi qua mà không theo.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt3-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt3-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 3 – Tuần 3: Một chữ ngắn",
+   "mo_ta": "Đám mây không biết chương 7: gói ý hướng về Thiên Chúa trong một chữ thật ngắn, như \"Chúa\" hay \"yêu\", và quay về chữ ấy mỗi khi bị kéo đi. Mỗi ngày ngồi im 30 phút với một chữ.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt3-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt3-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 3 – Tuần 4: Bóng tối thiêng liêng",
+   "mo_ta": "Thần học huyền nhiệm chương 1 của tác giả mang tên Dionysius: lời cầu xin được dẫn tới \"bóng tối\" vượt trên ánh sáng và hiểu biết, và chuyện ông Môsê trên núi. Mỗi ngày nhận ra một hình ảnh mình có về điều lớn lao, rồi ngồi im 30 phút.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt3-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt3-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 3 – Tuần 5: Im lặng trước mầu nhiệm",
+   "mo_ta": "Thần học huyền nhiệm chương 3: càng lên cao, lời càng ít, cho tới im lặng hoàn toàn. Đám mây không biết chương 46: đừng gồng ép, hãy nhẹ nhàng. Buổi tập dài nhất của khóa, 40 phút, và một lần đọc cùng một người.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt3-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt3-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 3 – Tuần 6: Ôn tập",
+   "mo_ta": "Ôn lại khóa bằng ba đoạn: Danh xưng Thiên Chúa chương 1 (chỉ nói về Thiên Chúa điều Kinh Thánh mặc khải), Thần học huyền nhiệm chương 5 (Ngài vượt trên mọi khẳng định và phủ định) và Đám mây không biết chương 6. Ngồi 30–40 phút, tự chấm sáu thói quen, giữ hai.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt3-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt4-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 4 – Tuần 1: Những người bé nhỏ nhất",
+   "mo_ta": "Ma-thi-ơ 25:34–40: \"hễ các ngươi đã làm việc đó cho một người trong những người rất hèn mọn nầy… ấy là đã làm cho chính mình ta\". Mỗi sáng đọc 5 phút, trong tuần làm hai việc cho người đang thiếu, tối nhìn lại 2 phút.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt4-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt4-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 4 – Tuần 2: Đức tin và việc làm",
+   "mo_ta": "Gia-cơ 2:14–17: \"nếu đức tin không sanh ra việc làm, thì tự mình nó chết\". Mỗi sáng đọc 5 phút và viết một kế hoạch \"nếu… thì…\" cho một việc tốt, tối nhìn lại xem đã làm chưa.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt4-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt4-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 4 – Tuần 3: Chia sẻ trong cộng đoàn",
+   "mo_ta": "Công vụ 2:44–47: các tín hữu đầu tiên \"bẻ bánh và dùng bữa chung với nhau cách vui vẻ thật thà\". Mỗi sáng đọc 5 phút; trong tuần góp một phần vào một bữa chung hay một việc chung của một nhóm mình thuộc về.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt4-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt4-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 4 – Tuần 4: Làm việc hết lòng",
+   "mo_ta": "Cô-lô-se 3:17, 23: \"Hễ làm việc gì, hãy hết lòng mà làm, như làm cho Chúa\". Mỗi ngày làm trọn một việc, không làm hai việc cùng lúc, và dừng việc đúng giờ đã định.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt4-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt4-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 4 – Tuần 5: Gia đình",
+   "mo_ta": "Cô-lô-se 3:12–14 và 1 Giăng 3:18: \"chớ yêu mến bằng lời nói và lưỡi, nhưng bằng việc làm và lẽ thật\". Trong tuần làm một việc thương cho từng người trong nhà mà không đợi nhờ, và có ít nhất 3 bữa ăn chung không điện thoại.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt4-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/kito-giao/kt4-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Kitô giáo 4 – Tuần 6: Ôn tập",
+   "mo_ta": "Mi-chê 6:8 và Ma-thi-ơ 6:3–4: làm sự công bình, ưa sự nhân từ, bước đi khiêm nhường; làm việc lành mà \"đừng cho tay tả biết tay hữu làm việc gì\". Tuần cuối làm một việc tốt kín đáo, tự chấm 6 thói quen, giữ 2 và viết kế hoạch 4 tuần.",
+   "url": "https://tamhonkhoe.com/khe/kito-giao/kt4-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg1-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 1 – Tuần 1: Ngồi với hơi thở",
+   "mo_ta": "Kinh Quán niệm hơi thở mở đầu bằng việc ngồi xuống và biết hơi thở vào, hơi thở ra. Mỗi ngày ngồi 10 phút, chỉ biết hơi thở.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg1-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg1-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 1 – Tuần 2: Bốn sự thật bằng lời mình",
+   "mo_ta": "Bài kinh đầu tiên của Đức Phật theo truyền thống: con đường giữa và bốn sự thật cao quý. Đọc chậm rồi viết lại bằng lời của mình.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg1-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg1-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 1 – Tuần 3: Lời nói",
+   "mo_ta": "Hai câu kệ Pháp Cú về thắng giận bằng lòng tử tế và nói thật. Mỗi ngày dừng một nhịp trước khi nói, và tập nói thật, nói nhẹ.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg1-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg1-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 1 – Tuần 4: Không làm hại",
+   "mo_ta": "Mọi loài đều sợ roi gậy, đều yêu sự sống: lấy mình làm ví dụ cho người. Mỗi ngày chọn và làm một việc không làm hại có chủ ý.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg1-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg1-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 1 – Tuần 5: Từ tâm",
+   "mo_ta": "Kinh Từ: sống ngay thẳng, hiền hòa, rồi mở rộng tâm thương tới mọi loài. Mỗi ngày 10 phút gửi lời chúc lành theo vòng rộng dần.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg1-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg1-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 1 – Tuần 6: Tự kiểm chứng",
+   "mo_ta": "Kinh gửi người Kālāma: khi tự mình biết điều gì đem lại tổn hại, điều gì đem lại lợi ích. Tuần cuối nhìn lại năm thói quen bằng chính ghi chép của mình.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg1-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg2-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 2 – Tuần 1: Niệm thân (1) – Hơi thở",
+   "mo_ta": "Kinh Niệm xứ (MN 10) nêu bốn chỗ đặt chánh niệm: thân, thọ, tâm, pháp. Tuần đầu bắt đầu từ thân, qua hơi thở. Mỗi ngày ngồi 15 phút, tăng dần lên 20 phút.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg2-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg2-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 2 – Tuần 2: Niệm thân (2) – Tư thế, việc thường ngày, tứ đại",
+   "mo_ta": "Kinh Niệm xứ đưa chánh niệm ra khỏi lúc ngồi: biết mình đang đi, đứng, ngồi, nằm, và tỉnh giác trong từng việc nhỏ. Mỗi ngày đi chậm 10 phút và ngồi 15 phút.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg2-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg2-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 2 – Tuần 3: Niệm thọ",
+   "mo_ta": "Chỗ thứ hai của chánh niệm là cảm thọ: mỗi trải nghiệm có vị dễ chịu, khó chịu hay trung tính. Mỗi ngày ngồi 20 phút và ghi nhận vị của trải nghiệm.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg2-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg2-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 2 – Tuần 4: Mũi tên thứ hai",
+   "mo_ta": "Kinh Mũi tên (SN 36.6) phân biệt cái đau của thân với nỗi khổ mà tâm thêm vào. Mỗi ngày ngồi 25 phút và ghi lại một lần nhận ra \"mũi tên thứ hai\".",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg2-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg2-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 2 – Tuần 5: Niệm tâm",
+   "mo_ta": "Chỗ thứ ba của chánh niệm là tâm: biết tâm đang có tham, sân, si hay không, đang co lại hay tán loạn. Mỗi ngày ngồi 25 phút và ghi một dòng \"thời tiết của tâm\".",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg2-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg2-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 2 – Tuần 6: Niệm pháp – Năm triền cái",
+   "mo_ta": "Chỗ thứ tư của chánh niệm là các pháp. Phần đầu nói về năm triền cái: ham muốn giác quan, ác ý, hôn trầm, trạo hối và nghi. Mỗi ngày ngồi 25–30 phút và nhận ra \"vị khách\" nào đang ghé.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg2-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg2-tuan-07",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 2 – Tuần 7: Thay ý nghĩ",
+   "mo_ta": "Kinh An trú tầm (MN 20) đưa ra các cách xử lý một ý nghĩ bất thiện cứ quay lại: thay bằng ý nghĩ lành, xem tác hại, không để ý tới, làm dịu dần. Mỗi ngày ngồi 30 phút và thử các cách ấy theo thứ tự.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg2-tuan-07/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg2-tuan-08",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 2 – Tuần 8: Hai loại ý nghĩ và ôn tập",
+   "mo_ta": "Kinh Song tầm (MN 19) kể Đức Phật trước khi giác ngộ chia ý nghĩ làm hai loại, và nhận ra điều gì nghĩ nhiều sẽ thành khuynh hướng của tâm. Mỗi ngày ngồi 30 phút, ôn lại bốn niệm xứ và chọn cách tập cho sau khóa.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg2-tuan-08/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg3-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 3 – Tuần 1: Đặc tính vô ngã",
+   "mo_ta": "Kinh Vô ngã tướng (SN 22.59) xét năm uẩn bằng một câu hỏi đơn giản: ta có ra lệnh được cho nó không? Mỗi ngày ngồi 30 phút và ghi một điều trong ngày không theo ý mình.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg3-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg3-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 3 – Tuần 2: Bọt nước",
+   "mo_ta": "Kinh Bọt nước (SN 22.95) ví năm uẩn với bọt nước, bong bóng, ảo ảnh, thân chuối và trò ảo thuật. Mỗi ngày ngồi 30 phút, tập thấy các cảm giác và âm thanh khởi lên rồi tan đi.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg3-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg3-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 3 – Tuần 3: Con rắn và chiếc bè",
+   "mo_ta": "Kinh Ví dụ con rắn (MN 22) dạy rằng lời dạy là chiếc bè để qua sông, không phải để vác theo, và nắm lời dạy sai cách thì như nắm đuôi rắn. Mỗi ngày ngồi 25 phút và viết về một 'chiếc bè' của mình.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg3-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg3-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 3 – Tuần 4: Gốc rễ mọi sự",
+   "mo_ta": "Kinh Pháp môn căn bản (MN 1) tả cách tâm nhận biết một vật rồi dựng thêm 'của tôi' lên đó. Mỗi ngày ngồi 35 phút, tập thấy chỗ khác nhau giữa điều mình thấy, nghe và điều mình thêm vào.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg3-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg3-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 3 – Tuần 5: Thực hành dài – buông điều không phải của mình",
+   "mo_ta": "Kinh Ví dụ con rắn (MN 22) kết bằng lời khuyên buông điều không phải của mình, qua hình ảnh cỏ lá trong rừng Jeta. Tuần này nối dài buổi tập lên 40–45 phút, có đi chậm ở giữa, và mỗi ngày buông một điều nhỏ.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg3-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg3-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 3 – Tuần 6: Ôn tập",
+   "mo_ta": "Đọc lại ba câu chính của khóa: 'cái này không phải của tôi', bài kệ bọt nước và chiếc bè. Mỗi ngày ngồi 30 phút với bài tập bạn thấy hợp nhất, tự chấm năm bài đã học và viết kế hoạch bốn tuần.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg3-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg4-tuan-01",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 4 – Tuần 1: Bổn phận trong các mối quan hệ",
+   "mo_ta": "Kinh Giáo thọ Thi-ca-la-việt (DN 31) đổi việc lễ sáu phương thành sáu nhóm quan hệ: cha mẹ, thầy, gia đình, bạn bè, người làm cùng, người tu. Mỗi ngày làm một việc nhỏ cho một 'phương'.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg4-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg4-tuan-02",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 4 – Tuần 2: Đời sống tại gia an lạc",
+   "mo_ta": "Kinh Dīghajāṇu (AN 8.54) nêu bốn điều đem lại an lạc cho người tại gia ngay đời này. Tuần này tập hai điều: làm trọn việc của mình và gần người bạn tốt.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg4-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg4-tuan-03",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 4 – Tuần 3: Soi lại việc mình làm",
+   "mo_ta": "Kinh Giáo giới La-hầu-la ở Ambalaṭṭhikā (MN 61) dùng hình ảnh tấm gương: soi việc mình làm trước, trong và sau khi làm. Mỗi ngày chọn một việc để soi ba lần.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg4-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg4-tuan-04",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 4 – Tuần 4: Vợ chồng đồng hành",
+   "mo_ta": "Kinh Sống bình đẳng (AN 4.55) kể về cha mẹ của Nakula, một cặp vợ chồng chung thủy từ thuở nhỏ. Mỗi ngày nói một lời dễ nghe với người bạn đời; trong tuần, cùng nói về điều cả hai coi trọng.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg4-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg4-tuan-05",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 4 – Tuần 5: Tiền bạc và cho đi",
+   "mo_ta": "AN 8.54 và DN 31 nói về chi tiêu cân bằng, chia của cải làm bốn phần, và lòng rộng rãi. Ghi thu chi bảy ngày, rồi cho đi một lần trong tuần.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg4-tuan-05/",
+   "cho_tre": false
+  },
+  {
+   "id": "khe/phat-giao/pg4-tuan-06",
+   "khoa": "khe",
+   "tieu_de": "Phật giáo 4 – Tuần 6: Ôn tập",
+   "mo_ta": "Bốn cách gắn kết người với người (DN 31), lời dặn soi lại việc làm (MN 61) và bài kệ tóm tắt đời sống tại gia (AN 8.54). Tự chấm năm thói quen của khóa, giữ lại hai.",
+   "url": "https://tamhonkhoe.com/khe/phat-giao/pg4-tuan-06/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt1-tuan-01",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 1 – Tuần 1: Lời cảm ơn trước bữa ăn",
+   "mo_ta": "Phục truyền 8:10, Ma-thi-ơ 14:19 và Qur'an 2:172 nói về việc cảm tạ khi ăn. Mỗi ngày dừng một phút trước một bữa ăn, nói hay nghĩ một lời cảm ơn bằng lời của mình.",
+   "url": "https://tamhonkhoe.com/than-the/tt1-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt1-tuan-02",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 1 – Tuần 2: Một bữa chậm",
+   "mo_ta": "Kinh Niệm xứ (MN 10) dạy tỉnh giác khi ăn, uống, nhai, nếm; Đạo Đức Kinh chương 12 nói năm vị làm miệng mất vị. Mỗi ngày ăn chậm một bữa trong khoảng 15 phút.",
+   "url": "https://tamhonkhoe.com/than-the/tt1-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt1-tuan-03",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 1 – Tuần 3: Bữa không màn hình",
+   "mo_ta": "Pirkei Avot, sách Công vụ và sách Truyền đạo nói về bữa ăn chung có lời hay và niềm vui. Tuần này có ít nhất ba bữa không màn hình, ăn cùng người khác nếu được.",
+   "url": "https://tamhonkhoe.com/than-the/tt1-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt1-tuan-04",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 1 – Tuần 4: Cảm ơn người trồng và người nấu",
+   "mo_ta": "Qur'an 80:24–32 mời con người nhìn vào thức ăn của mình; Talmud kể Ben Zoma nhớ bao nhiêu công sức mới có một ổ bánh. Tuần này nói một lời cảm ơn với người làm ra bữa ăn, rồi ôn lại cả khóa.",
+   "url": "https://tamhonkhoe.com/than-the/tt1-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt2-tuan-01",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 2 – Tuần 1: Đi thiền",
+   "mo_ta": "Kinh Niệm xứ (MN 10) dạy biết rõ mình đang đi, đứng, ngồi, nằm; Đạo Đức Kinh chương 64 nói cuộc đi nghìn dặm bắt đầu từ một bước chân. Mỗi ngày đi thật chậm 10 phút.",
+   "url": "https://tamhonkhoe.com/than-the/tt2-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt2-tuan-02",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 2 – Tuần 2: Giãn cơ chậm",
+   "mo_ta": "Kinh Niệm xứ (MN 10) dạy tỉnh giác khi co và duỗi tay chân; thư 1 Cô-rinh-tô 6:19–20 gọi thân thể là đền thờ. Mỗi ngày giãn cơ chậm 10 phút, không ép tới đau.",
+   "url": "https://tamhonkhoe.com/than-the/tt2-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt2-tuan-03",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 2 – Tuần 3: Chảy như nước",
+   "mo_ta": "Đạo Đức Kinh chương 78 nói không gì mềm yếu hơn nước; Ê-sai 40:29–31 nói về người chạy mà không mỏi mệt; Seneca khuyên bài tập ngắn, giản dị rồi quay về với tâm trí. Mỗi ngày nối giãn cơ và đi thành một buổi 15 phút.",
+   "url": "https://tamhonkhoe.com/than-the/tt2-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt2-tuan-04",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 2 – Tuần 4: Ôn tập và nhịp của riêng mình",
+   "mo_ta": "Epictetus (Encheiridion XLI) và thư 1 Ti-mô-thê 4:8 đặt việc tập thân thể ở hàng thứ yếu; một hadith trong Sahih al-Bukhari nhắc rằng thân thể có quyền của nó. Ôn ba tuần, tự chấm và chọn nhịp vận động cho tháng sau.",
+   "url": "https://tamhonkhoe.com/than-the/tt2-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt3-tuan-01",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 3 – Tuần 1: Ai không nên làm",
+   "mo_ta": "Bhagavad Gita nói đạo không thuộc về người nhịn ăn quá mức hay ăn uống quá độ; Kinh Pháp Cú gọi sức khỏe là phước lành cao nhất. Tuần này chưa đổi cách ăn: tự kiểm tra xem mình có nên tập không, và ghi lại nhịp ăn hiện nay.",
+   "url": "https://tamhonkhoe.com/than-the/tt3-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt3-tuan-02",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 3 – Tuần 2: Ăn thực vật như một kỷ luật",
+   "mo_ta": "Sáng thế ký kể thức ăn ban đầu là cây cỏ; Đa-ni-ên xin ăn rau đậu mười ngày; Seneca kể một năm không ăn thịt. Tuần này chọn một mức ăn thực vật vừa sức và giữ nó trong 7 ngày.",
+   "url": "https://tamhonkhoe.com/than-the/tt3-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt3-tuan-03",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 3 – Tuần 3: Khung giờ ăn 16:8",
+   "mo_ta": "Epictetus dạy tập sự chịu đựng cho mình, không khoe với ai; Truyền đạo nói mọi việc có thời của nó. Tuần này thử thu hẹp dần khung giờ ăn, từ 12 giờ xuống 8 giờ nếu thấy ổn, không cắt bớt khẩu phần.",
+   "url": "https://tamhonkhoe.com/than-the/tt3-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt3-tuan-04",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 3 – Tuần 4: Lắng nghe cơ thể và dừng lại",
+   "mo_ta": "Đạo Đức Kinh chương 44 nói người biết dừng thì không gặp nguy; hadith Bukhari 1975 kể Đức Tiên tri khuyên một người đừng nhịn chay mỗi ngày vì thân thể có quyền. Tuần này mỗi ngày nghe cơ thể hai phút, rồi chọn giữ, giảm hay dừng.",
+   "url": "https://tamhonkhoe.com/than-the/tt3-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt4-tuan-01",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 4 – Tuần 1: Ramadan",
+   "mo_ta": "Qur'an 2:183–185 nói về việc nhịn chay trong tháng Ramadan và những người được nhịn bù hay chuộc bằng cách nuôi ăn người thiếu thốn. Bài mô tả, không hướng dẫn nhịn ăn. Thực hành tuần này là đọc chậm và một việc cho đi.",
+   "url": "https://tamhonkhoe.com/than-the/tt4-tuan-01/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt4-tuan-02",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 4 – Tuần 2: Yom Kippur",
+   "mo_ta": "Lê-vi Ký 16:29–31 lập ngày Chuộc tội, ngày \"hạ mình\" và nghỉ mọi việc; Ê-sai 58:6–7 hỏi đâu là sự kiêng ăn được chọn. Bài mô tả, không hướng dẫn nhịn ăn. Thực hành tuần này là sửa lại một lỗi nhỏ với người khác.",
+   "url": "https://tamhonkhoe.com/than-the/tt4-tuan-02/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt4-tuan-03",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 4 – Tuần 3: Mùa Chay",
+   "mo_ta": "Ma-thi-ơ 4:1–2 kể Chúa Giê-su kiêng ăn bốn mươi ngày trong đồng vắng; Ma-thi-ơ 6:16–18 dạy kiêng ăn kín đáo. Bài mô tả Mùa Chay, không hướng dẫn nhịn ăn. Thực hành tuần này là một việc tốt làm kín đáo.",
+   "url": "https://tamhonkhoe.com/than-the/tt4-tuan-03/",
+   "cho_tre": false
+  },
+  {
+   "id": "than-the/tt4-tuan-04",
+   "khoa": "than-the",
+   "tieu_de": "Thân thể 4 – Tuần 4: Bát quan trai và ôn tập",
+   "mo_ta": "Kinh Tăng Chi AN 8.41 mô tả ngày trai giới tám chi phần của người tại gia, trong đó có giới không ăn sai giờ. Bài mô tả, không hướng dẫn nhịn ăn. Thực hành: một buổi tối không giải trí, rồi ôn lại bốn truyền thống.",
+   "url": "https://tamhonkhoe.com/than-the/tt4-tuan-04/",
+   "cho_tre": false
+  },
+  {
+   "id": "trang/bang-chung",
+   "khoa": "trang",
+   "tieu_de": "Bằng chứng",
+   "mo_ta": "Nhận định khoa học và đoạn kinh dùng trên tamhonkhoe.com, mỗi dòng có nhãn và nguồn.",
+   "url": "https://tamhonkhoe.com/bang-chung/",
+   "cho_tre": false
+  },
+  {
+   "id": "trang/gioi-thieu",
+   "khoa": "trang",
+   "tieu_de": "Giới thiệu và nguyên tắc",
+   "mo_ta": "tamhonkhoe.com là gì, viết cho ai, và năm câu một bài phải qua trước khi lên trang.",
+   "url": "https://tamhonkhoe.com/gioi-thieu/",
+   "cho_tre": false
+  },
+  {
+   "id": "trang/index",
+   "khoa": "trang",
+   "tieu_de": "Tâm Hồn Khỏe",
+   "mo_ta": "Tự học miễn phí đời sống tinh thần qua kinh điển gốc của nhiều truyền thống, trình bày công bằng và trung thực về bằng chứng.",
+   "url": "https://tamhonkhoe.com/",
+   "cho_tre": false
+  },
+  {
+   "id": "trang/nhat-ky-sua-doi",
+   "khoa": "trang",
+   "tieu_de": "Nhật ký sửa đổi",
+   "mo_ta": "Mỗi thay đổi đáng kể trên tamhonkhoe.com: bài nào lên trang, vì sao, ai duyệt.",
+   "url": "https://tamhonkhoe.com/nhat-ky-sua-doi/",
+   "cho_tre": false
+  },
+  {
+   "id": "trang/rieng-tu",
+   "khoa": "trang",
+   "tieu_de": "Riêng tư",
+   "mo_ta": "tamhonkhoe.com không dùng cookie, không theo dõi, không có biểu mẫu thu thông tin.",
+   "url": "https://tamhonkhoe.com/rieng-tu/",
+   "cho_tre": false
+  }
+ ]
+}

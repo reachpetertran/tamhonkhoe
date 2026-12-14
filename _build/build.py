@@ -230,6 +230,22 @@ def build(src, out, che_do):
         with open(os.path.join(out, 'sitemap.xml'), 'w', encoding='utf-8') as f:
             f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                     + ''.join(f'  <url><loc>https://tamhonkhoe.com{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+        # lessons.json (định dạng chung v1) cho app tre.daynentang.com: chỉ bài tiếng Việt đã lên public.
+        import json
+        ds = []
+        for b in bais:
+            if b.lang == 'en':
+                continue
+            ok, _ = b.qua_cong()
+            if not ok:
+                continue
+            nhom_ = b.rel.split('/')[0]
+            ds.append(dict(id=b.rel.rsplit('.', 1)[0], khoa=nhom_, tieu_de=b.title,
+                           mo_ta=str(b.meta.get('description', '') or ''), url='https://tamhonkhoe.com' + b.url,
+                           cho_tre=(nhom_ == 'goc-tre')))
+        with open(os.path.join(out, 'lessons.json'), 'w', encoding='utf-8') as f:
+            json.dump(dict(phien_ban='v1', site='tamhonkhoe.com', giay_phep='CC BY 4.0 (ngoại lệ theo nguồn)',
+                           so_bai=len(ds), bai=ds), f, ensure_ascii=False, indent=1)
     return bais
 
 
