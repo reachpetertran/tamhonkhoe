@@ -1354,13 +1354,13 @@ khoa:
     nhom: goc-tre
     ten: "Góc trẻ 6+"
     ten_en: "Kids’ corner 6+"
-    mo_ta: "Mười hai trò chơi 5–10 phút đi cùng 12 tuần Giao thoa: dừng lại, biết ơn, đổi vai, việc nhỏ mỗi ngày, lắng xuống, giúp người trong nhà, gửi lời chúc, làm lành, nhường, thay đổi trong tự nhiên, lắng nghe, tặng quà. Luôn có người lớn chơi cùng. Chưa dạy thử."
-    mo_ta_en: "Twelve 5–10 minute games that go with the 12 Convergence weeks: pausing, gratitude, swapping places, a small daily task, settling down, helping at home, good wishes, making up, letting others go first, change in nature, listening, giving. Always with an adult playing too. Not yet trial-taught."
+    mo_ta: "Hai mươi bốn trò chơi 5–10 phút. Hoạt động 1–12 đi cùng 12 tuần Giao thoa: dừng lại, biết ơn, đổi vai, việc nhỏ mỗi ngày, lắng xuống, giúp người trong nhà, gửi lời chúc, làm lành, nhường, thay đổi trong tự nhiên, lắng nghe, tặng quà. Hoạt động 13–24 rút từ mục Góc trẻ của các khóa: chờ tới lượt, đặt mình vào chỗ con vật nhỏ, cất bớt đồ, biết ơn bữa cơm, chào bạn ở nước khác, tự cổ vũ, khen đúng việc, chia sẻ, làm chậm một việc nhỏ, giữ lời hứa, nhìn lại mình đã lớn. Luôn có người lớn chơi cùng. Chưa dạy thử."
+    mo_ta_en: "Twenty-four 5–10 minute games. Activities 1–12 go with the 12 Convergence weeks: pausing, gratitude, swapping places, a small daily task, settling down, helping at home, good wishes, making up, letting others go first, change in nature, listening, giving. Activities 13–24 come from the kids’ corners of the courses: waiting your turn, imagining a small animal’s view, putting things away, thanks for a meal, greeting friends from other countries, cheering yourself on, specific praise, sharing, doing one small thing slowly, keeping a promise, seeing how you have grown. Always with an adult playing too. Not yet trial-taught."
     tang: "–"
     phut: "5–10"
     trang_thai: dang-mo
-    tien_do: "Đã lên trang đủ 12 hoạt động, chưa dạy thử"
-    tien_do_en: "All 12 activities published, not yet trial-taught"
+    tien_do: "Đã lên trang đủ 24 hoạt động, chưa dạy thử"
+    tien_do_en: "All 24 activities published, not yet trial-taught"
     duyet: chu-du-an
     ra_mat: "Th11/2026"
     ra_mat_en: "Nov 2026"
@@ -1378,6 +1378,18 @@ khoa:
       - goc-tre/gtr-10
       - goc-tre/gtr-11
       - goc-tre/gtr-12
+      - goc-tre/gtr-13
+      - goc-tre/gtr-14
+      - goc-tre/gtr-15
+      - goc-tre/gtr-16
+      - goc-tre/gtr-17
+      - goc-tre/gtr-18
+      - goc-tre/gtr-19
+      - goc-tre/gtr-20
+      - goc-tre/gtr-21
+      - goc-tre/gtr-22
+      - goc-tre/gtr-23
+      - goc-tre/gtr-24
     bai:
       - "Tượng đá biết thở | The breathing statue | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
       - "Ai đã giúp mình hôm nay? | Who helped me today? | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
@@ -1391,5 +1403,17 @@ khoa:
       - "Lá rơi | Falling leaves | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
       - "Nghe chuông tắt dần | Listening to the bell fade | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
       - "Món quà nhỏ | A small gift | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Chờ tới lượt | Waiting for my turn | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Nếu mình là… | If I were… | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Cất bớt một món | Put one thing away | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Hạt cơm từ đâu tới? | Where did this rice come from? | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Xin chào bằng nhiều thứ tiếng | Hello in many languages | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Lời cổ vũ cho chính mình | Cheering myself on | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Khen đúng việc | Praise the real thing | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Hộp chia sẻ | The sharing box | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Bưng ly nước | Carry the cup | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Lời hứa nhỏ | A small promise | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Hồi bé và bây giờ | When I was little, and now | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
+      - "Bức tường tập dần | The little-by-little wall | – | Chơi ít nhất 2 lần trong tuần | Play at least twice in the week"
     gioi_han: "Đăng trước khi dạy thử, theo quyết định của chủ dự án; mỗi trang ghi rõ \"chưa dạy thử\" và có mục ghi lại sau buổi chơi. Trò chơi không dạy giáo lý của tôn giáo nào. Không nhịn ăn, không ăn kiêng, không nói về sang chấn, không đưa chuyện chết chóc vào trò chơi; luôn có người lớn đi cùng. Chưa có nghiên cứu nào đo riêng các trò chơi này; nghiên cứu về chánh niệm, biết ơn và tha thứ ở trẻ là các chương trình nhiều buổi, nhiều nghiên cứu ở trẻ lớn hơn 10 tuổi. Kỹ năng cảm xúc cho trẻ 2–8 tuổi có trang gốc trên daynentang.com; ở đây chỉ đặt link."
     gioi_han_en: "Published before trial teaching, by decision of the project owner; each page says \"not yet trial-taught\" and has a section for notes after playing. The games do not teach any religion’s doctrine. No fasting, no dieting, no talk of trauma, no death in the games; always with an adult. No study has measured these particular games; research on mindfulness, gratitude and forgiveness in children involves multi-session programmes, and many studies are of children older than 10. Emotional skills for children aged 2–8 have their home on daynentang.com; we only link there."

@@ -2,7 +2,7 @@
  "phien_ban": "v1",
  "site": "tamhonkhoe.com",
  "giay_phep": "CC BY 4.0 (ngoại lệ theo nguồn)",
- "so_bai": 227,
+ "so_bai": 239,
  "bai": [
   {
    "id": "giao-thoa/tuan-01",
@@ -194,6 +194,102 @@
    "tieu_de": "Góc trẻ – Hoạt động 12: Món quà nhỏ",
    "mo_ta": "Chọn một người để tặng một tấm thiệp tự vẽ hoặc một món đồ chơi trẻ tự muốn cho, rồi cùng mang đi tặng. Đi cùng tuần Giao thoa \"Cho đi và ôn tập\".",
    "url": "https://tamhonkhoe.com/goc-tre/gtr-12/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-13",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 13: Chờ tới lượt",
+   "mo_ta": "Thay nhau đặt từng khối lên một cái tháp chung, chỉ đưa tay khi tới lượt mình. Rút từ Góc trẻ của bài Kitô giáo 1 – Tuần 6.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-13/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-14",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 14: Nếu mình là…",
+   "mo_ta": "Cùng tưởng tượng mình là một con vật nhỏ: sợ gì, thích gì, rồi chọn một việc nhẹ nhàng làm cho nó hôm nay. Rút từ Góc trẻ của bài Phật giáo 1 – Tuần 4.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-14/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-15",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 15: Cất bớt một món",
+   "mo_ta": "Trước giờ chơi, trẻ tự chọn cất bớt một món đồ, rồi cùng chơi với những món còn lại. Rút từ Góc trẻ của bài Đạo giáo 2 – Tuần 4.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-15/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-16",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 16: Hạt cơm từ đâu tới?",
+   "mo_ta": "Trước bữa ăn, cùng lần ngược bát cơm về tới ruộng, mưa và đất, rồi cả nhà nói lời cảm ơn. Rút từ Góc trẻ của bài Hiện diện trong việc thường – Tuần 4.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-16/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-17",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 17: Xin chào bằng nhiều thứ tiếng",
+   "mo_ta": "Đặt đồ chơi ở các góc phòng làm \"bạn ở nước khác\", trẻ đi tới chào từng bạn bằng tiếng của bạn ấy. Rút từ Góc trẻ của bài Hồi giáo 1 – Tuần 5.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-17/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-18",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 18: Lời cổ vũ cho chính mình",
+   "mo_ta": "Tìm câu tử tế trẻ sẽ nói với bạn khi bạn làm hỏng việc, rồi tập nói câu ấy với chính mình. Rút từ Góc trẻ của bài Gita và Upanishad nhập môn – Tuần 3.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-18/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-19",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 19: Khen đúng việc",
+   "mo_ta": "Mỗi người khen một người khác trong nhà, nhưng phải khen đúng việc người đó đã làm. Rút từ Góc trẻ của bài Do Thái giáo 2 – Tuần 4.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-19/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-20",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 20: Hộp chia sẻ",
+   "mo_ta": "Trẻ trang trí một chiếc hộp của cả nhà và tự chọn một món còn tốt để góp, không cần mua gì. Rút từ Góc trẻ của bài Do Thái giáo 4 – Tuần 3.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-20/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-21",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 21: Bưng ly nước",
+   "mo_ta": "Trẻ bưng nửa ly nước đi thật chậm qua phòng để tặng một người trong nhà, cố không làm đổ. Rút từ Góc trẻ của bài Kitô giáo 2 – Tuần 1.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-21/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-22",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 22: Lời hứa nhỏ",
+   "mo_ta": "Buổi sáng trẻ hứa một việc nhỏ cho người trong nhà; buổi tối cả nhà kể đã giữ lời chưa. Rút từ Góc trẻ của bài Kitô giáo 4 – Tuần 2.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-22/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-23",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 23: Hồi bé và bây giờ",
+   "mo_ta": "Xem ảnh hay đôi giày cũ của trẻ, kể hồi bé làm được gì và bây giờ làm được thêm gì. Rút từ Góc trẻ của bài Khắc kỷ 3 – Tuần 1.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-23/",
+   "cho_tre": true
+  },
+  {
+   "id": "goc-tre/gtr-24",
+   "khoa": "goc-tre",
+   "tieu_de": "Góc trẻ – Hoạt động 24: Bức tường tập dần",
+   "mo_ta": "Trẻ vẽ một việc trước đây chưa làm được mà bây giờ làm được, kể đã tập thế nào, rồi dán lên một góc tường. Rút từ Góc trẻ của bài Đạo giáo 4 – Tuần 6.",
+   "url": "https://tamhonkhoe.com/goc-tre/gtr-24/",
    "cho_tre": true
   },
   {
