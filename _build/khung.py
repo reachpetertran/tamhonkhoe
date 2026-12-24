@@ -476,13 +476,19 @@ def trang(out_root, path, title, desc, body, che_do, giay_phep='CC BY 4.0', curr
     return out
 
 
-# Header bảo mật (giống daynentang; site không dùng JavaScript nên chặn hẳn script)
+# Header bảo mật (giống daynentang; trang bài không dùng JavaScript nên chặn hẳn script).
+# Riêng /3d/ (app 3D tự viết) được chạy script, chỉ từ chính site này. Khối này phải đứng sau /*.
 HEADERS_CHUNG = '''/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
   Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'
   X-Frame-Options: DENY
+'''
+HEADERS_3D = '''
+/3d/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'none'
 '''
 HEADERS_NOIBO_THEM = '''  X-Robots-Tag: noindex, nofollow, noarchive
   Cache-Control: private, no-store
