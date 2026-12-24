@@ -13,13 +13,24 @@ import shutil
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from khung import (DAYNENTANG_GIUP, DAYNENTANG_GIUP_EN, GATE_KEYS, GATE_TEN, HEADERS_CHUNG,
+from khung import (DAYNENTANG_GIUP, DAYNENTANG_GIUP_EN, GATE_KEYS, GATE_TEN, HEADERS_3D, HEADERS_CHUNG,
                    HEADERS_NOIBO_THEM, KHE, KHE_EN, LICENSE_TEN, LICENSE_TEN_EN, LoiNoiDung,
                    doc_nguon, doc_tat_ca_bai, en_path, render_bai, trang)
 import khoa_hoc
 
 NHAN_STATUS = {'nhap': 'Bản nháp', 'day-thu': 'Đang dạy thử', 'da-duyet': 'Đã duyệt'}
 NHAN_STATUS_EN = {'nhap': 'Draft', 'day-thu': 'In trial teaching', 'da-duyet': 'Reviewed'}
+
+# Thẻ mở app 3D, đặt đầu trang mục lục của khe: (tiếng Việt, tiếng Anh)
+THE_3D = {
+    'khac-ky': (
+        '<a class="card" href="/3d/peter-athens/?vi"><h3>Nghe kể chuyện 3D: Peter ở Athens</h3><p>Peter ngồi hoặc đi '
+        'bộ trên một con phố Athens cổ đại và kể những chuyện Khắc kỷ ngắn bằng tiếng Anh, có phụ đề tiếng Việt. '
+        'Bạn chọn nghe gì tiếp theo. Khoảng 10 phút tất cả, tải chừng 5 MB.</p></a>',
+        '<a class="card" href="/3d/peter-athens/"><h3>3D stories: Peter of Athens</h3><p>Peter sits or walks on a street '
+        'in ancient Athens and tells short Stoic stories in spoken English. You choose what to hear next. About 10 '
+        'minutes in all, roughly a 5 MB download.</p></a>'),
+}
 
 
 def _the(b, che_do):
@@ -59,6 +70,11 @@ def build(src, out, che_do):
         p = os.path.join(src, 'assets', 'logo', fn)
         if os.path.exists(p):
             shutil.copy(p, os.path.join(out, fn))
+
+    # App 3D đã đóng sẵn (mã nguồn ở kho hocsauonha, tro-choi/): trang-3d/<tên>/ -> /3d/<tên>/
+    p3d = os.path.join(src, 'trang-3d')
+    if os.path.isdir(p3d):
+        shutil.copytree(p3d, os.path.join(out, '3d'))
 
     # Bài
     da_co = set()
@@ -138,9 +154,10 @@ def build(src, out, che_do):
     for slug, ten in KHE:
         ds, ds_en = nhom(vi_bais, f'khe/{slug}/'), nhom(en_bais, f'khe/{slug}/')
         ten_en = KHE_EN[slug]
-        muc(f'/khe/{slug}/', ten, f'Khe {ten} trên tamhonkhoe.com', f'<h1>{ten}</h1>' + _ds(ds, che_do) + tk(slug),
+        app, app_en = THE_3D.get(slug, ('', ''))
+        muc(f'/khe/{slug}/', ten, f'Khe {ten} trên tamhonkhoe.com', f'<h1>{ten}</h1>' + app + _ds(ds, che_do) + tk(slug),
             ten_en, f'{ten_en} on tamhonkhoe.com',
-            f'<h1>{ten_en}</h1>' + _ds(ds_en, che_do, en=True) + tk(slug, True))
+            f'<h1>{ten_en}</h1>' + app_en + _ds(ds_en, che_do, en=True) + tk(slug, True))
         khe_html += f'<a class="card" href="/khe/{slug}/"><h3>{ten}</h3><p class="muted">{len(ds)} bài</p></a>'
         khe_html_en += (f'<a class="card" href="{en_path(f"/khe/{slug}/")}"><h3>{ten_en}</h3>'
                         f'<p class="muted">{len(ds_en)} {"article" if len(ds_en) == 1 else "articles"}</p></a>')
@@ -219,14 +236,15 @@ def build(src, out, che_do):
 
     # Header bảo mật, robots, sitemap
     with open(os.path.join(out, '_headers'), 'w', encoding='utf-8') as f:
-        f.write(HEADERS_CHUNG + (HEADERS_NOIBO_THEM if che_do == 'noibo' else ''))
+        f.write(HEADERS_CHUNG + (HEADERS_NOIBO_THEM if che_do == 'noibo' else '') + HEADERS_3D)
     with open(os.path.join(out, 'robots.txt'), 'w', encoding='utf-8') as f:
         if che_do == 'noibo':
             f.write('User-agent: *\nDisallow: /\n')
         else:
             f.write('User-agent: *\nAllow: /\n\nSitemap: https://tamhonkhoe.com/sitemap.xml\n')
     if che_do == 'public':
-        urls = sorted(u for u in da_co if u != '/404.html')
+        urls = sorted([u for u in da_co if u != '/404.html']
+                      + ([f'/3d/{t}/' for t in os.listdir(p3d)] if os.path.isdir(p3d) else []))
         with open(os.path.join(out, 'sitemap.xml'), 'w', encoding='utf-8') as f:
             f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                     + ''.join(f'  <url><loc>https://tamhonkhoe.com{u}</loc></url>\n' for u in urls) + '</urlset>\n')
