@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-am="giong-1.bin" data-viet="0"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Peter of Athens</title>
+<html lang="en" data-am="giong-2.bin" data-viet="0"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Peter of Athens</title>
 <meta name="description" content="3D storytelling in English: Peter sits or walks on a street in ancient Athens, tells short Stoic stories, and you choose what to hear next."><link rel="canonical" href="https://tamhonkhoe.com/3d/peter-athens/"><meta name="theme-color" content="#9fc3dc"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="peter.css">
 </head><body>
 <canvas id="hinh" aria-label="A 3D street in ancient Athens, where Peter sits or walks while he tells stories"></canvas>
-<div id="tren" hidden><div class="t"><span id="ten"></span><small id="ten-vi" lang="vi"></small></div><button id="nut-ds">All stories</button><button id="cho-doi">Walk</button><button id="nut-cham" aria-pressed="false">Slow</button><button id="nut-vi" aria-pressed="false" lang="vi">Tiếng Việt</button><button id="nut-pho" aria-pressed="true">Street sounds</button><button id="nut-ve">About</button><a class="ra" href="/en/traditions/stoicism/">Exit</a></div>
+<div id="tren" hidden><div class="t"><span id="ten"></span><small id="ten-vi" lang="vi"></small></div><button id="nut-menu" aria-expanded="false" aria-controls="cong-cu">Menu</button><div id="cong-cu"><button id="nut-ds">All stories</button><button id="cho-doi">Walk</button><button id="nut-cham" aria-pressed="false">Slow</button><button id="nut-vi" aria-pressed="false" lang="vi">Tiếng Việt</button><button id="nut-pho" aria-pressed="true">Street sounds</button><button id="nut-ve">About</button></div><a class="ra" href="/en/traditions/stoicism/">Exit</a></div>
 <div id="duoi" data-che="ke" hidden><div id="loi" aria-live="polite"></div><div id="vach"><i></i></div><div id="dk"><button id="truoc">Back</button><button id="nghi" aria-pressed="false">Pause</button><button id="sau">Next</button></div><div id="chon"></div></div>
 <div id="dau"><h1>Peter of Athens</h1><p>Sit with a storyteller on a street in ancient Athens. He tells a short story, then you choose what to hear next.</p><p id="cho" role="status">Preparing the street…</p><button id="vao" class="to" hidden>Meet Peter</button><p id="ra-dau"><a href="/en/traditions/stoicism/">Exit</a></p></div>
 <div id="man"></div>
